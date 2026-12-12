@@ -48,7 +48,6 @@ section{padding:var(--sec) 0}
 .head{display:flex;flex-direction:column;align-items:flex-start;gap:20px;margin-bottom:48px}
 .head p{max-width:560px}
 .trow{display:flex;justify-content:space-between;align-items:center;width:100%;gap:32px}
-.trow .badge{margin:-36px 0}
 .page-hero{position:relative;padding:190px 0 96px;text-align:center;border-bottom:0}
 .page-hero .wrap{display:flex;flex-direction:column;align-items:center;gap:24px}
 .page-hero h1{max-width:900px}.page-hero p{max-width:560px}
@@ -195,7 +194,7 @@ textarea{height:96px;resize:vertical}
  .nav.open .menu{display:flex;flex-direction:column;gap:0;position:absolute;top:86px;left:0;right:0;background:var(--paper);padding:8px 16px 16px;border-bottom:1px solid var(--line)}
  .nav.open .menu a{padding:14px 0;border-bottom:1px solid var(--line)}
  .page-hero{padding:140px 0 78px}.page-hero .eyebrow{left:32px;top:102px}.page-hero .float{right:28px;bottom:34px}
- .head{margin-bottom:32px}.badge{width:56px;height:56px}.badge svg{width:24px;height:24px}.trow{gap:12px;align-items:flex-start}.trow .badge{margin:-6px 0 0}
+ .head{margin-bottom:32px}.badge{width:56px;height:56px}.badge svg{width:24px;height:24px}
  .g3,.g4,.g2{grid-template-columns:1fr}.card{min-height:300px}.step{min-height:360px}
  .words{grid-template-columns:50px 1fr}.words .ph{display:none}.words ul{font-size:32px}.words .count{font-size:24px}
  .s-row,.snap{grid-template-columns:1fr}.s-row .ph{height:300px}
