@@ -26,11 +26,11 @@ p{line-height:1.55;letter-spacing:-.005em}
 .btn{display:inline-flex;align-items:center;gap:14px;height:50px;padding:0 26px;border-radius:999px;background:var(--orange);color:var(--navy);font-family:var(--f-ui);font-weight:700;font-size:15px;border:1.5px solid var(--orange);cursor:pointer;transition:.2s;white-space:nowrap}
 .btn .d{display:inline-flex;gap:4px}.btn .d i{width:6px;height:6px;border-radius:50%;background:currentColor;opacity:.95}
 .btn .d i:nth-child(2){opacity:.6}.btn .d i:nth-child(3){opacity:.3}
-.btn:hover{background:#ff7a26;border-color:#ff7a26}
+.btn:not(.out):hover{background:#ff7a26;border-color:#ff7a26}
 .btn.out{background:transparent;color:var(--orange)}
-.btn.out:hover{border-color:var(--green);color:var(--green);background:transparent}
+.btn.out:hover,.btn.out:focus-visible,.btn.out:active{border-color:var(--green)!important;color:var(--green)!important;background:transparent!important}
 .btn.out.white{color:#fff;border-color:rgba(255,255,255,.7)}
-.btn.out.white:hover{border-color:var(--green);color:var(--green)}
+
 .btn.sm{height:44px;padding:0 22px;font-size:14px}
 .btns{display:flex;gap:12px;flex-wrap:wrap}
 /* pills */
