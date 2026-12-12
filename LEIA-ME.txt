@@ -1,0 +1,21 @@
+SITE SQUADRA (HTML estático)
+
+PUBLICAR NO GITHUB PAGES (grátis)
+1. Crie uma conta em github.com e um repositório novo, público, ex.: squadra-site.
+2. Envie todos os arquivos desta pasta (index.html, styles.css etc.) para o repositório.
+   Pelo navegador: "Add file" > "Upload files", arraste os arquivos, "Commit changes".
+3. Em Settings > Pages: Source = "Deploy from a branch", branch main, pasta / (root). Salve.
+4. Em 1-2 minutos o site abre em https://SEU-USUARIO.github.io/squadra-site/
+
+FORMULÁRIO (envia para o seu e-mail)
+1. Crie conta grátis em formspree.io, crie um formulário e informe o seu e-mail.
+2. Copie o ID (algo como xyzabcde).
+3. Em contact.html, troque YOUR_FORM_ID pelo ID (action="https://formspree.io/f/xyzabcde").
+O e-mail não aparece no site.
+
+PENDENTE
+- Logo: aplicada (assets/marca.svg). Os demais arquivos de logo estão em assets/
+- Fotos e cases: os blocos coloridos são provisórios. Em work.html, os projetos entram na grade id="projects".
+- Imagem de compartilhamento (og:image) e favicon.
+
+Para refazer as páginas a partir do texto: python3 build.py (edita os textos em build.py).
