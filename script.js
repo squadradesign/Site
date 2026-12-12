@@ -13,3 +13,13 @@
    var o=document.getElementById('ok');o.style.display='block';if(r.ok){o.textContent="Thank you! We'll reply soon.";form.reset();}else{o.textContent='Something went wrong. Please message us on WhatsApp.';}
   }).catch(function(){var o=document.getElementById('ok');o.style.display='block';o.textContent='Something went wrong. Please message us on WhatsApp.';});});}
 })();
+/* scroll-driven active word (Framer ScrollWords) */
+(function(){
+ var blocks=document.querySelectorAll('[data-scrollwords]');if(!blocks.length)return;
+ function upd(){var vh=window.innerHeight;blocks.forEach(function(b){
+  var li=b.querySelectorAll('li'),c=b.querySelector('.count'),r=b.getBoundingClientRect();
+  var p=(vh*0.75-r.top)/(r.height+vh*0.25);p=Math.max(0,Math.min(.999,p));
+  var i=Math.floor(p*li.length);li.forEach(function(x,k){x.classList.toggle('act',k===i)});
+  if(c)c.textContent=('0'+(i+1)).slice(-2);});}
+ window.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',upd);upd();
+})();

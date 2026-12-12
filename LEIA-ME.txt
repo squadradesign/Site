@@ -15,7 +15,8 @@ O e-mail não aparece no site.
 
 PENDENTE
 - Logo: aplicada (assets/marca.svg). Os demais arquivos de logo estão em assets/
-- Fotos e cases: os blocos coloridos são provisórios. Em work.html, os projetos entram na grade id="projects".
+- Fotos: as imagens vêm do CDN do Framer (framerusercontent.com). Para não depender do Framer, baixe-as para assets/ e troque os links.
+- Cases: em work.html, os projetos entram na grade id="projects".
 - Imagem de compartilhamento (og:image) e favicon.
 
 Para refazer as páginas a partir do texto: python3 build.py (edita os textos em build.py).
