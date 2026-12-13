@@ -24,6 +24,7 @@ T = {
  'Services — Squadra': 'Serviços — Squadra',
  'Tell us about your project. We reply in one working day.': 'Conte sobre o seu projeto. Respondemos em um dia útil.',
  'Contact — Squadra': 'Contato — Squadra',
+ 'Portrait of the designer behind Squadra': 'Retrato da designer por trás da Squadra',
  # nav / footer
  'Work': 'Projetos', 'Studio': 'Estúdio', 'Services': 'Serviços', 'Contact': 'Contato',
  'Start a project': 'Começar um projeto',
@@ -191,7 +192,7 @@ def to_pt(s, page):
     s = re.sub(r'((?:content|alt|aria-label|value)=")([^"]+)(")', lambda m: m.group(1) + T.get(m.group(2), m.group(2)) + m.group(3), s)
     s = s.replace('<html lang="en">', '<html lang="pt-BR">')
     # assets live one folder up
-    s = re.sub(r'(href|src)="(styles\.css|script\.js|assets/)', r'\1="../\2', s)
+    s = re.sub(r'(href|src|srcset)="(styles\.css|script\.js|assets/)', r'\1="../\2', s)
     # language switch: PT active, EN points to the English page
     s = s.replace('<a href="%s" class="on" aria-current="true">EN</a><span>/</span><a href="pt/%s" hreflang="pt-BR">PT</a>' % (page, page),
                   '<a href="../%s" hreflang="en">EN</a><span>/</span><a href="%s" class="on" aria-current="true">PT</a>' % (page, page))
