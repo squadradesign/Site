@@ -7,13 +7,14 @@
    e.style.display=n?'none':'';});
   e.style.display=p.children.length?'none':'';}
  var form=document.getElementById('form');
- if(form){form.addEventListener('submit',function(ev){
-  if(form.action.indexOf('__unset__')>-1){ev.preventDefault();document.getElementById('ok').style.display='block';document.getElementById('ok').textContent='Form not connected yet. Please message us on WhatsApp.';return;}
-  ev.preventDefault();fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}}).then(function(r){return r.json().catch(function(){return {}}).then(function(j){
-   var o=document.getElementById('ok');o.style.display='block';
-   if(r.ok&&String(j.success)==='true'){o.textContent="Thank you! We'll reply soon.";form.reset();}
-   else{o.textContent=(j&&j.message)?j.message:'Something went wrong. Please message us on WhatsApp.';}
-  })}).catch(function(){var o=document.getElementById('ok');o.style.display='block';o.textContent='Something went wrong. Please message us on WhatsApp.';});});}
+ if(form){
+  var ok=document.getElementById('ok');
+  if(/[?&]sent=1/.test(location.search)){ok.style.display='block';ok.textContent="Thank you! We'll reply soon.";}
+  form.addEventListener('submit',function(){
+   var n=form.querySelector('[name=_next]');if(n)n.value=location.origin+location.pathname+'?sent=1';
+   var bt=form.querySelector('button[type=submit]');if(bt){bt.disabled=true;bt.firstChild.textContent='Sending… ';}
+  });
+ }
 })();
 /* scroll-driven active word (Framer ScrollWords) */
 (function(){
