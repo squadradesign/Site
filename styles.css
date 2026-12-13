@@ -439,3 +439,8 @@ section{padding:var(--sec) 0}
 }
 /* filled buttons: green fill on hover */
 .btn:not(.out):hover,.btn:not(.out):focus-visible{background:var(--green);border-color:var(--green);color:var(--navy)}
+/* ribbon: shoulders flow straight into the track, no navy notch */
+.ribbon .track{border-radius:0}
+.ribbon .sh{width:100px}
+@media(max-width:1100px){.ribbon .sh{width:68px}}
+@media(max-width:760px){.ribbon .sh{width:36px}}
