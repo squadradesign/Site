@@ -174,7 +174,7 @@ RAW = {
  'Brand, packaging and<br>graphic design studio': 'Estúdio de identidade visual,<br>embalagens e design gráfico',
  'Good design starts with<br>a clear message.': 'Um bom design começa com<br>uma mensagem clara.',
  'Good design<br>starts with a<br>clear message.': 'Um bom design<br>começa com uma<br>mensagem clara.',
- '<textPath href="#rp">IDENTITY • PACKAGING • GRAPHIC •</textPath>': '<textPath href="#rp">IDENTIDADE • EMBALAGENS • GRÁFICO •</textPath>',
+ 'IDENTITY&#160;&#160;•&#160;&#160;PACKAGING&#160;&#160;•&#160;&#160;GRAPHIC&#160;&#160;•&#160;&#160;': 'IDENTIDADE&#160;&#160;•&#160;&#160;EMBALAGENS&#160;&#160;•&#160;&#160;GRÁFICO&#160;&#160;•&#160;&#160;',
  'Three disciplines,<br>one clear voice.': 'Três frentes,<br>uma voz clara.',
  'Strategic and practical,<br>in equal measure': 'Estratégico e prático,<br>na mesma medida',
  'Four principles that<br>shape every project.': 'Quatro princípios que<br>guiam cada projeto.',
