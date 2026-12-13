@@ -26,3 +26,14 @@
   if(c)c.textContent=('0'+(i+1)).slice(-2);});}
  window.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',upd);upd();
 })();
+/* Home badge: spread the text evenly around the whole ring, in every browser */
+(function(){
+ var ts=document.querySelectorAll('.spin svg.ring text');if(!ts.length)return;
+ function fit(){ts.forEach(function(t){
+  var p=document.getElementById('rp'),C=p&&p.getTotalLength?p.getTotalLength():2*Math.PI*50;
+  t.setAttribute('letter-spacing','0');
+  var len=t.getComputedTextLength(),n=t.textContent.length;
+  if(len>0&&n>0)t.setAttribute('letter-spacing',((C-len)/n).toFixed(3));
+ });}
+ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);else window.addEventListener('load',fit);
+})();
