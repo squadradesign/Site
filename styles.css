@@ -457,3 +457,4 @@ section{padding:var(--sec) 0}
 .c-form form>.btn{align-self:flex-start}
 .c-det .note .btn,.c-form form>.btn{height:50px}
 .c-det{border:1px solid var(--navy)}
+@media(max-width:380px){.c-det .row a,.c-det .row span{font-size:16px}.cols a{font-size:14px}}
