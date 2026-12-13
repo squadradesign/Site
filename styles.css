@@ -482,3 +482,5 @@ section{padding:var(--sec) 0}
 .s-row picture{display:block}
 .s-row .portrait{height:auto;object-fit:cover;object-position:50% 40%;background:var(--navy)}
 @media(max-width:760px){.s-row .portrait{aspect-ratio:4/3!important;object-position:50% 22%}}
+.words picture{display:block}
+.words .portrait{height:auto;object-fit:cover;object-position:50% 30%;background:var(--navy)}
