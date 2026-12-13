@@ -437,3 +437,5 @@ section{padding:var(--sec) 0}
  .words>div:last-child{display:none}
  .s-row .block{aspect-ratio:4/3!important}
 }
+/* filled buttons: green fill on hover */
+.btn:not(.out):hover,.btn:not(.out):focus-visible{background:var(--green);border-color:var(--green);color:var(--navy)}
