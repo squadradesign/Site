@@ -7,11 +7,10 @@ PUBLICAR NO GITHUB PAGES (grátis)
 3. Em Settings > Pages: Source = "Deploy from a branch", branch main, pasta / (root). Salve.
 4. Em 1-2 minutos o site abre em https://SEU-USUARIO.github.io/squadra-site/
 
-FORMULÁRIO (envia para o seu e-mail)
-1. Crie conta grátis em formspree.io, crie um formulário e informe o seu e-mail.
-2. Copie o ID (algo como xyzabcde).
-3. Em contact.html, troque YOUR_FORM_ID pelo ID (action="https://formspree.io/f/xyzabcde").
-O e-mail não aparece no site.
+FORMULÁRIO (envia para contato@squadradsgn.com.br)
+O formulário usa o FormSubmit (formsubmit.co), grátis e sem conta.
+No primeiro envio, o FormSubmit manda um e-mail de ativação para contato@squadradsgn.com.br.
+Clique em "Activate Form" nesse e-mail; a partir daí as mensagens chegam normalmente.
 
 PENDENTE
 - Logo: aplicada (assets/marca.svg). Os demais arquivos de logo estão em assets/

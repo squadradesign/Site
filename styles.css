@@ -444,3 +444,7 @@ section{padding:var(--sec) 0}
 .ribbon .sh{width:100px}
 @media(max-width:1100px){.ribbon .sh{width:68px}}
 @media(max-width:760px){.ribbon .sh{width:36px}}
+/* footer: contact details shown in full */
+.cols{grid-template-columns:1.2fr .8fr 1fr 1.3fr}
+.cols a{white-space:nowrap}.cols svg{flex:none}
+@media(max-width:760px){.cols{grid-template-columns:1fr 1fr}.cols>div:last-child{grid-column:1/-1}}

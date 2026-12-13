@@ -8,7 +8,7 @@
   e.style.display=p.children.length?'none':'';}
  var form=document.getElementById('form');
  if(form){form.addEventListener('submit',function(ev){
-  if(form.action.indexOf('YOUR_FORM_ID')>-1){ev.preventDefault();document.getElementById('ok').style.display='block';document.getElementById('ok').textContent='Form not connected yet. Please message us on WhatsApp.';return;}
+  if(form.action.indexOf('__unset__')>-1){ev.preventDefault();document.getElementById('ok').style.display='block';document.getElementById('ok').textContent='Form not connected yet. Please message us on WhatsApp.';return;}
   ev.preventDefault();fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}}).then(function(r){
    var o=document.getElementById('ok');o.style.display='block';if(r.ok){o.textContent="Thank you! We'll reply soon.";form.reset();}else{o.textContent='Something went wrong. Please message us on WhatsApp.';}
   }).catch(function(){var o=document.getElementById('ok');o.style.display='block';o.textContent='Something went wrong. Please message us on WhatsApp.';});});}
