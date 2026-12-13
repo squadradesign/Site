@@ -20,3 +20,10 @@ PENDENTE
 - Imagem de compartilhamento (og:image) e favicon.
 
 Para refazer as páginas a partir do texto: python3 build.py (edita os textos em build.py).
+
+VERSÃO EM PORTUGUÊS (pasta pt/)
+As páginas em português são geradas a partir das páginas em inglês.
+Depois de mudar qualquer página em inglês, rode na raiz do repositório:
+   python3 tools/build-pt.py
+Os textos em português ficam em tools/build-pt.py (listas T e RAW). Frase nova em inglês precisa ganhar a tradução lá.
+O seletor EN/PT fica no menu, ao lado de "Start a project".

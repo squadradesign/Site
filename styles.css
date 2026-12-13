@@ -458,3 +458,11 @@ section{padding:var(--sec) 0}
 .c-det .note .btn,.c-form form>.btn{height:50px}
 .c-det{border:1px solid var(--navy)}
 @media(max-width:380px){.c-det .row a,.c-det .row span{font-size:16px}.cols a{font-size:14px}}
+/* language switch, next to Start a project */
+.nav-r{display:flex;align-items:center;gap:20px}
+.lang{display:flex;align-items:center;gap:6px;font-family:var(--f-ui);font-weight:600;font-size:13px;letter-spacing:.02em;color:rgba(13,40,69,.45)}
+.lang span{opacity:.6}
+.lang a{transition:color .2s}.lang a:hover{color:#1f5aa6}
+.lang a.on{color:var(--navy)}
+@media(max-width:760px){.nav-r{gap:8px}}
+@media(max-width:380px){.words ul,.words.belief ul{font-size:24px}.words,.words.belief{grid-template-columns:36px 1fr;gap:16px}}

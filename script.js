@@ -8,11 +8,11 @@
   e.style.display=p.children.length?'none':'';}
  var form=document.getElementById('form');
  if(form){
-  var ok=document.getElementById('ok');
-  if(/[?&]sent=1/.test(location.search)){ok.style.display='block';ok.textContent="Thank you! We'll reply soon.";}
+  var ok=document.getElementById('ok'),pt=(document.documentElement.lang||'').indexOf('pt')===0;
+  if(/[?&]sent=1/.test(location.search)){ok.style.display='block';ok.textContent=pt?'Obrigada! Responderemos em breve.':"Thank you! We'll reply soon.";}
   form.addEventListener('submit',function(){
    var n=form.querySelector('[name=_next]');if(n)n.value=location.origin+location.pathname+'?sent=1';
-   var bt=form.querySelector('button[type=submit]');if(bt){bt.disabled=true;bt.firstChild.textContent='Sending… ';}
+   var bt=form.querySelector('button[type=submit]');if(bt){bt.disabled=true;bt.firstChild.textContent=pt?'Enviando… ':'Sending… ';}
   });
  }
 })();
