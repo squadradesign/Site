@@ -448,3 +448,12 @@ section{padding:var(--sec) 0}
 .cols{grid-template-columns:1.2fr .8fr 1fr 1.3fr}
 .cols a{white-space:nowrap}.cols svg{flex:none}
 @media(max-width:760px){.cols{grid-template-columns:1fr 1fr}.cols>div:last-child{grid-column:1/-1}}
+/* contact: both buttons on the same line, textarea fills the form */
+.c-det .note{margin:auto 0 0}
+.c-form{display:flex;flex-direction:column}
+.c-form form{flex:1;display:flex;flex-direction:column}
+.c-form form>label:last-of-type{flex:1;margin-bottom:24px}
+.c-form textarea{flex:1;min-height:120px}
+.c-form form>.btn{align-self:flex-start}
+.c-det .note .btn,.c-form form>.btn{height:50px}
+.c-det{border:1px solid var(--navy)}
