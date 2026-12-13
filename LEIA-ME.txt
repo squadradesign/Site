@@ -15,7 +15,8 @@ O e-mail não aparece no site.
 
 PENDENTE
 - Logo: aplicada (assets/marca.svg). Os demais arquivos de logo estão em assets/
-- Fotos: as imagens vêm do CDN do Framer (framerusercontent.com). Para não depender do Framer, baixe-as para assets/ e troque os links.
+- Imagens: os cards usam blocos de cor da paleta até as imagens dos cases chegarem (classe .block). Sem fotos de pessoas.
+- Home: a seção Selected Work está escondida (comentário em index.html) até os cases ficarem prontos.
 - Cases: em work.html, os projetos entram na grade id="projects".
 - Imagem de compartilhamento (og:image) e favicon.
 
