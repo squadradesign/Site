@@ -488,3 +488,5 @@ section{padding:var(--sec) 0}
 .step.photo picture{position:absolute;inset:0;z-index:0}
 .step.photo picture img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
 .step.photo>picture{position:absolute}
+/* mobile: no portrait (and its caption) next to "Good design starts with a clear message" */
+@media(max-width:760px){.s-row>div:first-child{display:none}.s-row{padding-top:32px}}
