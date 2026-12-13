@@ -484,3 +484,7 @@ section{padding:var(--sec) 0}
 @media(max-width:760px){.s-row .portrait{aspect-ratio:4/3!important;object-position:50% 22%}}
 .words picture{display:block}
 .words .portrait{height:auto;object-fit:cover;object-position:50% 30%;background:var(--navy)}
+/* step cards with the designer's photos */
+.step.photo picture{position:absolute;inset:0;z-index:0}
+.step.photo picture img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.step.photo>picture{position:absolute}
