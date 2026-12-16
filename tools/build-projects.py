@@ -107,9 +107,11 @@ def page(p, allp, lang):
     # 3. cover
     out.append('<section class="case-cover"><div class="wrap">%s</div></section>'
                % picture(p['cover']['file'], p['cover']['alt'][lang], 'r169', up))
-    # 4. overview
-    out.append('<section class="case-ov-s"><div class="wrap case-ov"><h2>%s</h2><div class="case-text">%s</div></div></section>'
-               % (t['overview'], ''.join('<p>%s</p>' % e(x) for x in p['overview'][lang])))
+    # 4. overview (centered: star, pill, story)
+    star_svg = re.search(r'<svg[^>]*>.*?</svg>', star, re.S).group(0)
+    out.append('<section class="case-ov-s"><div class="wrap case-ov"><span class="ov-star">%s</span><span class="pill">%s</span>'
+               '<div class="case-text">%s</div></div></section>'
+               % (star_svg, t['overview'], ''.join('<p>%s</p>' % e(x) for x in p['overview'][lang])))
     # 6. gallery: every image gets an automatic number and its caption
     g, n = [], 0
     for b in p['gallery']:
