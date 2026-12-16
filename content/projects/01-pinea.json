@@ -144,57 +144,14 @@
    "type": "image-full",
    "items": [
     {
-     "src": "pinea-08.jpg",
+     "src": "pinea-08-site-uniform.jpg",
      "alt": {
-      "en": "Pinea Construtora, project image 7",
-      "pt": "Pinea Construtora, imagem do projeto 7"
+      "en": "Worker in a white hard hat and navy uniform with a small Pinea logo on the back, facing a building under construction",
+      "pt": "Profissional de capacete branco e uniforme azul-marinho com o logo pequeno da Pinea nas costas, de frente para um prédio em construção"
      },
      "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
-     }
-    }
-   ]
-  },
-  {
-   "type": "image-pair",
-   "items": [
-    {
-     "src": "pinea-09.jpg",
-     "alt": {
-      "en": "Pinea Construtora, project image 8",
-      "pt": "Pinea Construtora, imagem do projeto 8"
-     },
-     "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
-     }
-    },
-    {
-     "src": "pinea-10.jpg",
-     "alt": {
-      "en": "Pinea Construtora, project image 9",
-      "pt": "Pinea Construtora, imagem do projeto 9"
-     },
-     "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
-     }
-    }
-   ]
-  },
-  {
-   "type": "image-full",
-   "items": [
-    {
-     "src": "pinea-11.jpg",
-     "alt": {
-      "en": "Pinea Construtora, project image 10",
-      "pt": "Pinea Construtora, imagem do projeto 10"
-     },
-     "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
+      "en": "From project to build, Pinea's care is in the smallest details.",
+      "pt": "Do projeto à obra, o cuidado da Pinea está nos mínimos detalhes."
      }
     }
    ]
