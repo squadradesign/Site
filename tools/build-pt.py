@@ -184,7 +184,7 @@ T = {
 # Sentences split across several tags, replaced as raw HTML
 RAW = {
  '<h1>We shape clear <span class="hl">brands</span> and stronger <span class="hl" style="transform:rotate(2deg)">stories</span></h1>':
- '<h1>Criamos <span class="hl">marcas</span> claras e <span class="hl" style="transform:rotate(2deg)">histórias</span> mais fortes</h1>',
+ '<h1>Criamos <span class="hl" style="transform:rotate(2deg)">marcas</span> claras e <span class="hl" style="transform:rotate(-2deg);margin-top:.22em">histórias</span> mais fortes</h1>',
  'Brand, packaging and<br>graphic design studio': 'Estúdio de identidade visual,<br>embalagens e design gráfico',
  'Good design starts with<br>a clear message.': 'Um bom design começa com<br>uma mensagem clara.',
  'Good design<br>starts with a<br>clear message.': 'Um bom design<br>começa com uma<br>mensagem clara.',
