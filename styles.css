@@ -529,3 +529,11 @@ section{padding:var(--sec) 0}
 /* studio: designer photo on the left (desktop/tablet) */
 @media(min-width:761px){.designer-row{grid-template-columns:456px 1fr}.designer-row picture{order:-1}}
 @media(min-width:761px) and (max-width:1100px){.designer-row{grid-template-columns:1fr 1fr}}
+/* services: align titles/texts/deliverables across the 3 engagement cards */
+@media(min-width:1101px){
+.eng{grid-template-rows:1fr auto auto auto;row-gap:0}
+.eng .card{display:grid;grid-row:span 4;grid-template-rows:subgrid;row-gap:0}
+.eng .card>div:not(.top){display:contents}
+.eng .card .top{padding-bottom:24px}
+.eng .card .tiny{align-self:start}
+}
