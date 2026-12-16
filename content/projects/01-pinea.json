@@ -11,8 +11,8 @@
   "pt": "Pinea Construtora"
  },
  "summary": {
-  "en": "Short project summary coming soon.",
-  "pt": "Resumo curto do projeto em breve."
+  "en": "From pine tree to building site",
+  "pt": "Do pinheiro à obra"
  },
  "client": {
   "en": "Pinea Construtora",
@@ -20,10 +20,20 @@
  },
  "services": {
   "en": [
-   "Brand Identity"
+   "Visual identity",
+   "Brand guidelines",
+   "Stationery",
+   "Uniforms",
+   "Construction site signs",
+   "Ongoing support"
   ],
   "pt": [
-   "Identidade visual"
+   "Identidade visual",
+   "Manual da marca",
+   "Papelaria",
+   "Uniformes",
+   "Placas de obra",
+   "Acompanhamento contínuo"
   ]
  },
  "cover": {
@@ -35,12 +45,10 @@
  },
  "overview": {
   "en": [
-   "From a pine tree to a building",
    "The company was born with an uncommon promise: clients follow every step of the build, but never have to solve anything. From buying the materials to the final handover, Pinea takes care of it all.",
    "Squadra joined at the birth of the brand. While the founder wanted to immortalize the family name, Pinheiro, in his brand, our challenge was to make a newborn construction company look like what it already wanted to be: innovative, high-end and different from everything around it."
   ],
   "pt": [
-   "Do pinheiro à obra",
    "A construtora nascia com uma promessa pouco comum: o cliente acompanha cada passo da obra, mas não precisa resolver nada. Da compra dos materiais à entrega final, tudo fica com a Pinea.",
    "A Squadra chegou junto, no nascimento da marca. Enquanto o fundador queria eternizar o nome da família, Pinheiro, em sua marca, o nosso desafio era fazer uma construtora recém-nascida parecer o que já queria ser: inovadora, de alto padrão e diferente de tudo o que havia por perto."
   ]
