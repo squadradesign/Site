@@ -120,8 +120,8 @@ def page(p, allp, lang):
             figs.append('<figure class="g-fig">%s<figcaption><span class="g-num">%02d</span><span class="g-cap">%s</span></figcaption></figure>'
                         % (picture(it['src'], it['alt'][lang], RATIO[b['type']], up), n, e(it['caption'][lang])))
         g.append('<div class="g-%s">%s</div>' % (b['type'][6:], ''.join(figs)))
-    out.append('<section class="case-gal"><div class="wrap"><div class="head"><span class="pill">%s</span><div class="trow"><h2>%s</h2></div></div>'
-               '<div class="gallery">%s</div></div></section>' % (t['gallery_pill'], t['gallery'], ''.join(g)))
+    out.append('<section class="case-gal"><div class="wrap"><div class="head"><span class="pill">%s</span></div>'
+               '<div class="gallery">%s</div></div></section>' % (t['gallery_pill'], ''.join(g)))
     # 7. next projects (circular)
     k = [x['slug'] for x in allp].index(p['slug'])
     nxt = [allp[(k + 1) % len(allp)], allp[(k + 2) % len(allp)]]
