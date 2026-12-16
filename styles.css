@@ -519,3 +519,10 @@ section{padding:var(--sec) 0}
 .proj:hover .proj-btn{color:var(--navy)!important;border-color:var(--navy)!important}
 .proj .proj-btn:hover,.proj .proj-btn:focus-visible{background:var(--navy)!important;color:#fff!important;border-color:var(--navy)!important}
 @media(max-width:760px){.proj .proj-btn{margin:16px 12px 0}}
+/* studio: designer row */
+.designer-row{display:grid;grid-template-columns:1fr 456px;gap:80px;align-items:center}
+.designer-row .head{margin:0}
+.designer-row picture{display:block}
+.designer-row .portrait{aspect-ratio:456/460;height:auto;object-fit:cover;object-position:50% 40%;background:var(--navy)}
+@media(max-width:1100px){.designer-row{grid-template-columns:1fr 1fr;gap:40px}}
+@media(max-width:760px){.designer-row{grid-template-columns:1fr;gap:28px}.designer-row .portrait{aspect-ratio:4/3;object-position:50% 22%}}
