@@ -573,3 +573,4 @@ section{padding:var(--sec) 0}
  .g-pair{grid-template-columns:minmax(0,1fr);gap:36px}
  .g-cap{font-size:15px}
 }
+.g-full .g-cap{max-width:760px}

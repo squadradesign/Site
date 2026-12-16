@@ -15,8 +15,8 @@ root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 out = os.path.join(root, 'assets', 'projects', name)
 im = ImageOps.exif_transpose(Image.open(src)).convert('RGB')
 W, H = SIZES[kind]
-if im.width < W:  # never upscale: keep the proportion at the original width
-    W, H = im.width, round(im.width * H / W)
+scale = min(1, im.width / W, im.height / H)  # never upscale
+W, H = round(W * scale), round(H * scale)
 im = ImageOps.fit(im, (W, H), Image.LANCZOS)
 q = 85
 while True:
