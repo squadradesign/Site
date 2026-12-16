@@ -144,7 +144,7 @@ T = {
  'Single project': 'Projeto único',
  'For a specific need, like a logo, a label or a deck.': 'Para uma necessidade específica, como um logo, um rótulo ou uma apresentação.',
  'Deliverables may include': 'Entregas podem incluir',
- 'Closed scope · Clear deliverables · Print-ready files': 'Escopo fechado · Entregas claras · Arquivos prontos para impressão',
+ 'Packaging and labels · Presentations · Websites · Custom projects': 'Embalagens e rótulos · Apresentações · Sites · Personalizados',
  'Brand package': 'Pacote de marca',
  'For brands that need a complete, consistent identity.': 'Para marcas que precisam de uma identidade completa e consistente.',
  'Identity system · Guidelines · Key applications': 'Sistema de identidade · Manual da marca · Principais aplicações',
