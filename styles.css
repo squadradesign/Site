@@ -490,3 +490,10 @@ section{padding:var(--sec) 0}
 .step.photo>picture{position:absolute}
 /* mobile: no portrait (and its caption) next to "Good design starts with a clear message" */
 @media(max-width:760px){.s-row>div:first-child{display:none}.s-row{padding-top:32px}}
+/* hero: project photos */
+.stack .c.photo{background:var(--navy);border-color:var(--navy)}
+.stack .c.photo picture{position:absolute;inset:0}
+.stack .c.photo img{width:100%;height:100%;object-fit:cover;border-radius:19px}
+.stack .c1.photo img{object-position:75% 30%}
+.stack .c2.photo img{object-position:40% 50%}
+.stack .c3.photo img{object-position:80% 50%}
