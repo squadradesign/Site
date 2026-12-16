@@ -28,6 +28,12 @@ T = {
  'Poster for a psychology practice, framed on a dark blue wall': 'Pôster de um consultório de psicologia, emoldurado em uma parede azul-escura',
  'Caseirinhos bread packaging on a breakfast table': 'Embalagens de pão Caseirinhos em uma mesa de café da manhã',
  'Pinea Construtora sign in front of a building under construction': 'Placa da Pinea Construtora em frente a um prédio em construção',
+ 'Construction / Brand Identity': 'Construção / Identidade Visual',
+ 'Kidswear / Brand Identity': 'Moda infantil / Identidade Visual',
+ 'Bakery / Packaging Design': 'Padaria / Design de Embalagens',
+ 'Gifts &amp; Events / Packaging Design': 'Presentes e Eventos / Design de Embalagens',
+ 'Psychology / Brand Identity': 'Psicologia / Identidade Visual',
+ 'Image coming soon': 'Imagem em breve',
  # nav / footer
  'Work': 'Projetos', 'Studio': 'Estúdio', 'Services': 'Serviços', 'Contact': 'Contato',
  'Start a project': 'Começar um projeto',
