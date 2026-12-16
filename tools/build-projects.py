@@ -20,13 +20,11 @@ L = {
  'en': {'client': 'Client', 'services': 'Services', 'overview': 'Project overview',
         'gallery_pill': 'Project gallery', 'gallery': 'Selected moments from the work.', 'next': 'Next project',
         'continue': 'Continue exploring the work', 'back': 'Back to all projects',
-        'view': 'View project',
-        'words': ['Strategy', 'Identity', 'Packaging', 'Craft', 'Clarity', 'Character']},
+        'view': 'View project'},
  'pt': {'client': 'Cliente', 'services': 'Serviços', 'overview': 'Visão geral',
         'gallery_pill': 'Galeria do projeto', 'gallery': 'Momentos selecionados do projeto.', 'next': 'Próximo projeto',
         'continue': 'Continue explorando os projetos', 'back': 'Voltar para todos os projetos',
-        'view': 'Ver projeto',
-        'words': ['Estratégia', 'Identidade', 'Embalagem', 'Ofício', 'Clareza', 'Personalidade']},
+        'view': 'Ver projeto'},
 }
 DOTS = '<span class="d"><i></i><i></i><i></i></span>'
 RATIO = {'image-full': 'r169', 'image-portrait': 'r45', 'image-pair': 'r11'}
@@ -55,7 +53,7 @@ def shell(lang):
     head = s[:s.index('<section class="page-hero')]
     rib = s.index('<div class="ribbon"')
     cta = s.rindex('<section>', 0, rib)
-    tail = s[cta:rib] + '<div class="ribbon" aria-hidden="true"><span class="sh l"></span><span class="sh r"></span><div class="track"></div></div>' + s[s.index('<footer', rib):]
+    tail = s[cta:]   # CTA, word ribbon (same as the other pages) and footer
     star = re.search(r'<b><svg.*?</svg></b>', s[rib:], re.S).group(0)
     return head, tail, star
 
@@ -112,9 +110,6 @@ def page(p, allp, lang):
     # 4. overview
     out.append('<section class="case-ov-s"><div class="wrap case-ov"><h2>%s</h2><div class="case-text">%s</div></div></section>'
                % (t['overview'], ''.join('<p>%s</p>' % e(x) for x in p['overview'][lang])))
-    # 5. ticker (one per page)
-    words = ''.join('<span>%s</span>%s' % (w, star) for w in t['words'])
-    out.append('<div class="ticker" aria-hidden="true"><div class="marq">%s</div></div>' % (words * 4))
     # 6. gallery: every image gets an automatic number and its caption
     g, n = [], 0
     for b in p['gallery']:
