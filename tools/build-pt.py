@@ -36,6 +36,7 @@ T = {
  'Image coming soon': 'Imagem em breve',
  'Presentation': 'Apresentações',
  'View project': 'Ver projeto',
+ 'Pinea Construtora site sign on a concrete building under construction': 'Placa de obra da Pinea Construtora em um prédio de concreto em construção',
  'One wine, one story': 'Um vinho, uma história',
  'Graphic Design Project': 'Projeto de Design Gráfico',
  # nav / footer
