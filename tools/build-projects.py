@@ -18,18 +18,18 @@ DOMAIN = 'https://squadradsgn.com.br'
 
 L = {
  'en': {'client': 'Client', 'services': 'Services', 'overview': 'Project overview',
-        'gallery': 'Selected moments from the work', 'next': 'Next project',
+        'gallery_pill': 'Project gallery', 'gallery': 'Selected moments from the work.', 'next': 'Next project',
         'continue': 'Continue exploring the work', 'back': 'Back to all projects',
         'view': 'View project',
         'words': ['Strategy', 'Identity', 'Packaging', 'Craft', 'Clarity', 'Character']},
  'pt': {'client': 'Cliente', 'services': 'Serviços', 'overview': 'Visão geral',
-        'gallery': 'Momentos selecionados do projeto', 'next': 'Próximo projeto',
+        'gallery_pill': 'Galeria do projeto', 'gallery': 'Momentos selecionados do projeto.', 'next': 'Próximo projeto',
         'continue': 'Continue explorando os projetos', 'back': 'Voltar para todos os projetos',
         'view': 'Ver projeto',
         'words': ['Estratégia', 'Identidade', 'Embalagem', 'Ofício', 'Clareza', 'Personalidade']},
 }
 DOTS = '<span class="d"><i></i><i></i><i></i></span>'
-RATIO = {'image-full': 'r169', 'image-portrait': 'r45', 'pair': 'r11'}
+RATIO = {'image-full': 'r169', 'image-portrait': 'r45', 'image-pair': 'r11'}
 
 
 def e(s):
@@ -115,18 +115,17 @@ def page(p, allp, lang):
     # 5. ticker (one per page)
     words = ''.join('<span>%s</span>%s' % (w, star) for w in t['words'])
     out.append('<div class="ticker" aria-hidden="true"><div class="marq">%s</div></div>' % (words * 4))
-    # 6. gallery
-    g = []
+    # 6. gallery: every image gets an automatic number and its caption
+    g, n = [], 0
     for b in p['gallery']:
-        ty = b['type']
-        if ty in ('image-full', 'image-portrait'):
-            g.append('<div class="g-%s">%s</div>' % (ty[6:], picture(b['file'], b['alt'][lang], RATIO[ty], up)))
-        elif ty == 'image-pair':
-            g.append('<div class="g-pair">%s</div>' % ''.join(picture(i['file'], i['alt'][lang], 'r11', up) for i in b['images']))
-        elif ty == 'text-block':
-            g.append('<div class="g-text"><h3>%s</h3><p>%s</p></div>' % (e(b['title'][lang]), e(b['text'][lang])))
-    out.append('<section class="case-gal"><div class="wrap"><div class="head"><div class="trow"><h2>%s</h2></div></div>'
-               '<div class="gallery">%s</div></div></section>' % (t['gallery'], ''.join(g)))
+        figs = []
+        for it in b['items']:
+            n += 1
+            figs.append('<figure class="g-fig">%s<figcaption><span class="g-num">%02d</span><span class="g-cap">%s</span></figcaption></figure>'
+                        % (picture(it['src'], it['alt'][lang], RATIO[b['type']], up), n, e(it['caption'][lang])))
+        g.append('<div class="g-%s">%s</div>' % (b['type'][6:], ''.join(figs)))
+    out.append('<section class="case-gal"><div class="wrap"><div class="head"><span class="pill">%s</span><div class="trow"><h2>%s</h2></div></div>'
+               '<div class="gallery">%s</div></div></section>' % (t['gallery_pill'], t['gallery'], ''.join(g)))
     # 7. next projects (circular)
     k = [x['slug'] for x in allp].index(p['slug'])
     nxt = [allp[(k + 1) % len(allp)], allp[(k + 2) % len(allp)]]

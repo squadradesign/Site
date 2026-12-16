@@ -48,103 +48,148 @@
  "gallery": [
   {
    "type": "image-full",
-   "file": "minimates-02.jpg",
-   "alt": {
-    "en": "Mini Mates, project image 2",
-    "pt": "Mini Mates, imagem do projeto 2"
-   }
-  },
-  {
-   "type": "text-block",
-   "title": {
-    "en": "Mascot",
-    "pt": "Mascote"
-   },
-   "text": {
-    "en": "Short description coming soon.",
-    "pt": "Descrição curta em breve."
-   }
-  },
-  {
-   "type": "image-portrait",
-   "file": "minimates-03.jpg",
-   "alt": {
-    "en": "Mini Mates, project image 3",
-    "pt": "Mini Mates, imagem do projeto 3"
-   }
+   "items": [
+    {
+     "src": "minimates-02.jpg",
+     "alt": {
+      "en": "Mini Mates, project image 1",
+      "pt": "Mini Mates, imagem do projeto 1"
+     },
+     "caption": {
+      "en": "Image caption coming soon.",
+      "pt": "Legenda da imagem em breve."
+     }
+    }
+   ]
   },
   {
    "type": "image-pair",
-   "images": [
+   "items": [
     {
-     "file": "minimates-04.jpg",
+     "src": "minimates-03.jpg",
+     "alt": {
+      "en": "Mini Mates, project image 2",
+      "pt": "Mini Mates, imagem do projeto 2"
+     },
+     "caption": {
+      "en": "Image caption coming soon.",
+      "pt": "Legenda da imagem em breve."
+     }
+    },
+    {
+     "src": "minimates-04.jpg",
+     "alt": {
+      "en": "Mini Mates, project image 3",
+      "pt": "Mini Mates, imagem do projeto 3"
+     },
+     "caption": {
+      "en": "Image caption coming soon.",
+      "pt": "Legenda da imagem em breve."
+     }
+    }
+   ]
+  },
+  {
+   "type": "image-portrait",
+   "items": [
+    {
+     "src": "minimates-05.jpg",
      "alt": {
       "en": "Mini Mates, project image 4",
       "pt": "Mini Mates, imagem do projeto 4"
+     },
+     "caption": {
+      "en": "Image caption coming soon.",
+      "pt": "Legenda da imagem em breve."
      }
-    },
+    }
+   ]
+  },
+  {
+   "type": "image-full",
+   "items": [
     {
-     "file": "minimates-05.jpg",
+     "src": "minimates-06.jpg",
      "alt": {
       "en": "Mini Mates, project image 5",
       "pt": "Mini Mates, imagem do projeto 5"
+     },
+     "caption": {
+      "en": "Image caption coming soon.",
+      "pt": "Legenda da imagem em breve."
      }
     }
    ]
-  },
-  {
-   "type": "image-full",
-   "file": "minimates-06.jpg",
-   "alt": {
-    "en": "Mini Mates, project image 6",
-    "pt": "Mini Mates, imagem do projeto 6"
-   }
-  },
-  {
-   "type": "image-portrait",
-   "file": "minimates-07.jpg",
-   "alt": {
-    "en": "Mini Mates, project image 7",
-    "pt": "Mini Mates, imagem do projeto 7"
-   }
-  },
-  {
-   "type": "text-block",
-   "title": {
-    "en": "Stationery",
-    "pt": "Papelaria"
-   },
-   "text": {
-    "en": "Short description coming soon.",
-    "pt": "Descrição curta em breve."
-   }
   },
   {
    "type": "image-pair",
-   "images": [
+   "items": [
     {
-     "file": "minimates-08.jpg",
+     "src": "minimates-07.jpg",
      "alt": {
-      "en": "Mini Mates, project image 8",
-      "pt": "Mini Mates, imagem do projeto 8"
+      "en": "Mini Mates, project image 6",
+      "pt": "Mini Mates, imagem do projeto 6"
+     },
+     "caption": {
+      "en": "Image caption coming soon.",
+      "pt": "Legenda da imagem em breve."
      }
     },
     {
-     "file": "minimates-09.jpg",
+     "src": "minimates-08.jpg",
      "alt": {
-      "en": "Mini Mates, project image 9",
-      "pt": "Mini Mates, imagem do projeto 9"
+      "en": "Mini Mates, project image 7",
+      "pt": "Mini Mates, imagem do projeto 7"
+     },
+     "caption": {
+      "en": "Image caption coming soon.",
+      "pt": "Legenda da imagem em breve."
      }
     }
    ]
   },
   {
    "type": "image-full",
-   "file": "minimates-10.jpg",
-   "alt": {
-    "en": "Mini Mates, project image 10",
-    "pt": "Mini Mates, imagem do projeto 10"
-   }
+   "items": [
+    {
+     "src": "minimates-09.jpg",
+     "alt": {
+      "en": "Mini Mates, project image 8",
+      "pt": "Mini Mates, imagem do projeto 8"
+     },
+     "caption": {
+      "en": "Image caption coming soon.",
+      "pt": "Legenda da imagem em breve."
+     }
+    }
+   ]
+  },
+  {
+   "type": "image-pair",
+   "items": [
+    {
+     "src": "minimates-10.jpg",
+     "alt": {
+      "en": "Mini Mates, project image 9",
+      "pt": "Mini Mates, imagem do projeto 9"
+     },
+     "caption": {
+      "en": "Image caption coming soon.",
+      "pt": "Legenda da imagem em breve."
+     }
+    },
+    {
+     "src": "minimates-11.jpg",
+     "alt": {
+      "en": "Mini Mates, project image 10",
+      "pt": "Mini Mates, imagem do projeto 10"
+     },
+     "caption": {
+      "en": "Image caption coming soon.",
+      "pt": "Legenda da imagem em breve."
+     }
+    }
+   ]
   }
  ]
 }

@@ -31,8 +31,9 @@ O seletor EN/PT fica no menu, ao lado de "Start a project".
 PÁGINAS DOS PROJETOS (cases)
 - Conteúdo: content/projects/NN-slug.json (um arquivo por case, textos EN e PT).
   Campos: slug, order, filter, tag, title, summary, client, services, cover,
-  overview (parágrafos), gallery (blocos image-full, image-pair, image-portrait,
-  text-block) e alt de cada imagem em EN e PT.
+  overview (parágrafos) e gallery: lista de blocos (type = image-full,
+  image-pair ou image-portrait) com items; cada item tem src, alt e caption
+  em EN e PT. O número (01, 02...) é gerado automaticamente.
 - Depois de editar um JSON (ou uma página EN), rode:  python3 tools/build-pt.py
   (gera pt/ e, no fim, projects/ e pt/projects/).
 - Imagens: coloque em assets/projects/ com o nome que está no JSON

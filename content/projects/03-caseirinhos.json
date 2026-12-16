@@ -48,103 +48,148 @@
  "gallery": [
   {
    "type": "image-full",
-   "file": "caseirinhos-02.jpg",
-   "alt": {
-    "en": "Caseirinhos, project image 2",
-    "pt": "Caseirinhos, imagem do projeto 2"
-   }
-  },
-  {
-   "type": "text-block",
-   "title": {
-    "en": "Mascot",
-    "pt": "Mascote"
-   },
-   "text": {
-    "en": "Short description coming soon.",
-    "pt": "Descrição curta em breve."
-   }
-  },
-  {
-   "type": "image-portrait",
-   "file": "caseirinhos-03.jpg",
-   "alt": {
-    "en": "Caseirinhos, project image 3",
-    "pt": "Caseirinhos, imagem do projeto 3"
-   }
+   "items": [
+    {
+     "src": "caseirinhos-02.jpg",
+     "alt": {
+      "en": "Caseirinhos, project image 1",
+      "pt": "Caseirinhos, imagem do projeto 1"
+     },
+     "caption": {
+      "en": "Image caption coming soon.",
+      "pt": "Legenda da imagem em breve."
+     }
+    }
+   ]
   },
   {
    "type": "image-pair",
-   "images": [
+   "items": [
     {
-     "file": "caseirinhos-04.jpg",
+     "src": "caseirinhos-03.jpg",
+     "alt": {
+      "en": "Caseirinhos, project image 2",
+      "pt": "Caseirinhos, imagem do projeto 2"
+     },
+     "caption": {
+      "en": "Image caption coming soon.",
+      "pt": "Legenda da imagem em breve."
+     }
+    },
+    {
+     "src": "caseirinhos-04.jpg",
+     "alt": {
+      "en": "Caseirinhos, project image 3",
+      "pt": "Caseirinhos, imagem do projeto 3"
+     },
+     "caption": {
+      "en": "Image caption coming soon.",
+      "pt": "Legenda da imagem em breve."
+     }
+    }
+   ]
+  },
+  {
+   "type": "image-portrait",
+   "items": [
+    {
+     "src": "caseirinhos-05.jpg",
      "alt": {
       "en": "Caseirinhos, project image 4",
       "pt": "Caseirinhos, imagem do projeto 4"
+     },
+     "caption": {
+      "en": "Image caption coming soon.",
+      "pt": "Legenda da imagem em breve."
      }
-    },
+    }
+   ]
+  },
+  {
+   "type": "image-full",
+   "items": [
     {
-     "file": "caseirinhos-05.jpg",
+     "src": "caseirinhos-06.jpg",
      "alt": {
       "en": "Caseirinhos, project image 5",
       "pt": "Caseirinhos, imagem do projeto 5"
+     },
+     "caption": {
+      "en": "Image caption coming soon.",
+      "pt": "Legenda da imagem em breve."
      }
     }
    ]
-  },
-  {
-   "type": "image-full",
-   "file": "caseirinhos-06.jpg",
-   "alt": {
-    "en": "Caseirinhos, project image 6",
-    "pt": "Caseirinhos, imagem do projeto 6"
-   }
-  },
-  {
-   "type": "image-portrait",
-   "file": "caseirinhos-07.jpg",
-   "alt": {
-    "en": "Caseirinhos, project image 7",
-    "pt": "Caseirinhos, imagem do projeto 7"
-   }
-  },
-  {
-   "type": "text-block",
-   "title": {
-    "en": "Icons",
-    "pt": "Ícones"
-   },
-   "text": {
-    "en": "Short description coming soon.",
-    "pt": "Descrição curta em breve."
-   }
   },
   {
    "type": "image-pair",
-   "images": [
+   "items": [
     {
-     "file": "caseirinhos-08.jpg",
+     "src": "caseirinhos-07.jpg",
      "alt": {
-      "en": "Caseirinhos, project image 8",
-      "pt": "Caseirinhos, imagem do projeto 8"
+      "en": "Caseirinhos, project image 6",
+      "pt": "Caseirinhos, imagem do projeto 6"
+     },
+     "caption": {
+      "en": "Image caption coming soon.",
+      "pt": "Legenda da imagem em breve."
      }
     },
     {
-     "file": "caseirinhos-09.jpg",
+     "src": "caseirinhos-08.jpg",
      "alt": {
-      "en": "Caseirinhos, project image 9",
-      "pt": "Caseirinhos, imagem do projeto 9"
+      "en": "Caseirinhos, project image 7",
+      "pt": "Caseirinhos, imagem do projeto 7"
+     },
+     "caption": {
+      "en": "Image caption coming soon.",
+      "pt": "Legenda da imagem em breve."
      }
     }
    ]
   },
   {
    "type": "image-full",
-   "file": "caseirinhos-10.jpg",
-   "alt": {
-    "en": "Caseirinhos, project image 10",
-    "pt": "Caseirinhos, imagem do projeto 10"
-   }
+   "items": [
+    {
+     "src": "caseirinhos-09.jpg",
+     "alt": {
+      "en": "Caseirinhos, project image 8",
+      "pt": "Caseirinhos, imagem do projeto 8"
+     },
+     "caption": {
+      "en": "Image caption coming soon.",
+      "pt": "Legenda da imagem em breve."
+     }
+    }
+   ]
+  },
+  {
+   "type": "image-pair",
+   "items": [
+    {
+     "src": "caseirinhos-10.jpg",
+     "alt": {
+      "en": "Caseirinhos, project image 9",
+      "pt": "Caseirinhos, imagem do projeto 9"
+     },
+     "caption": {
+      "en": "Image caption coming soon.",
+      "pt": "Legenda da imagem em breve."
+     }
+    },
+    {
+     "src": "caseirinhos-11.jpg",
+     "alt": {
+      "en": "Caseirinhos, project image 10",
+      "pt": "Caseirinhos, imagem do projeto 10"
+     },
+     "caption": {
+      "en": "Image caption coming soon.",
+      "pt": "Legenda da imagem em breve."
+     }
+    }
+   ]
   }
  ]
 }

@@ -48,122 +48,148 @@
  "gallery": [
   {
    "type": "image-full",
-   "file": "vinhos-02.jpg",
-   "alt": {
-    "en": "One wine, one story, project image 2",
-    "pt": "Um vinho, uma história, imagem do projeto 2"
-   }
-  },
-  {
-   "type": "text-block",
-   "title": {
-    "en": "Smartek Life",
-    "pt": "Smartek Life"
-   },
-   "text": {
-    "en": "Short description coming soon.",
-    "pt": "Descrição curta em breve."
-   }
-  },
-  {
-   "type": "image-portrait",
-   "file": "vinhos-03.jpg",
-   "alt": {
-    "en": "One wine, one story, project image 3",
-    "pt": "Um vinho, uma história, imagem do projeto 3"
-   }
+   "items": [
+    {
+     "src": "vinhos-02.jpg",
+     "alt": {
+      "en": "One wine, one story, project image 1",
+      "pt": "Um vinho, uma história, imagem do projeto 1"
+     },
+     "caption": {
+      "en": "Image caption coming soon.",
+      "pt": "Legenda da imagem em breve."
+     }
+    }
+   ]
   },
   {
    "type": "image-pair",
-   "images": [
+   "items": [
     {
-     "file": "vinhos-04.jpg",
+     "src": "vinhos-03.jpg",
+     "alt": {
+      "en": "One wine, one story, project image 2",
+      "pt": "Um vinho, uma história, imagem do projeto 2"
+     },
+     "caption": {
+      "en": "Image caption coming soon.",
+      "pt": "Legenda da imagem em breve."
+     }
+    },
+    {
+     "src": "vinhos-04.jpg",
+     "alt": {
+      "en": "One wine, one story, project image 3",
+      "pt": "Um vinho, uma história, imagem do projeto 3"
+     },
+     "caption": {
+      "en": "Image caption coming soon.",
+      "pt": "Legenda da imagem em breve."
+     }
+    }
+   ]
+  },
+  {
+   "type": "image-portrait",
+   "items": [
+    {
+     "src": "vinhos-05.jpg",
      "alt": {
       "en": "One wine, one story, project image 4",
       "pt": "Um vinho, uma história, imagem do projeto 4"
+     },
+     "caption": {
+      "en": "Image caption coming soon.",
+      "pt": "Legenda da imagem em breve."
      }
-    },
+    }
+   ]
+  },
+  {
+   "type": "image-full",
+   "items": [
     {
-     "file": "vinhos-05.jpg",
+     "src": "vinhos-06.jpg",
      "alt": {
       "en": "One wine, one story, project image 5",
       "pt": "Um vinho, uma história, imagem do projeto 5"
+     },
+     "caption": {
+      "en": "Image caption coming soon.",
+      "pt": "Legenda da imagem em breve."
      }
     }
    ]
-  },
-  {
-   "type": "image-full",
-   "file": "vinhos-06.jpg",
-   "alt": {
-    "en": "One wine, one story, project image 6",
-    "pt": "Um vinho, uma história, imagem do projeto 6"
-   }
-  },
-  {
-   "type": "image-portrait",
-   "file": "vinhos-07.jpg",
-   "alt": {
-    "en": "One wine, one story, project image 7",
-    "pt": "Um vinho, uma história, imagem do projeto 7"
-   }
-  },
-  {
-   "type": "text-block",
-   "title": {
-    "en": "FAB Áudio e Vídeo",
-    "pt": "FAB Áudio e Vídeo"
-   },
-   "text": {
-    "en": "Short description coming soon.",
-    "pt": "Descrição curta em breve."
-   }
   },
   {
    "type": "image-pair",
-   "images": [
+   "items": [
     {
-     "file": "vinhos-08.jpg",
+     "src": "vinhos-07.jpg",
      "alt": {
-      "en": "One wine, one story, project image 8",
-      "pt": "Um vinho, uma história, imagem do projeto 8"
+      "en": "One wine, one story, project image 6",
+      "pt": "Um vinho, uma história, imagem do projeto 6"
+     },
+     "caption": {
+      "en": "Image caption coming soon.",
+      "pt": "Legenda da imagem em breve."
      }
     },
     {
-     "file": "vinhos-09.jpg",
+     "src": "vinhos-08.jpg",
      "alt": {
-      "en": "One wine, one story, project image 9",
-      "pt": "Um vinho, uma história, imagem do projeto 9"
+      "en": "One wine, one story, project image 7",
+      "pt": "Um vinho, uma história, imagem do projeto 7"
+     },
+     "caption": {
+      "en": "Image caption coming soon.",
+      "pt": "Legenda da imagem em breve."
      }
     }
    ]
   },
   {
-   "type": "text-block",
-   "title": {
-    "en": "Pinea Construtora",
-    "pt": "Pinea Construtora"
-   },
-   "text": {
-    "en": "Short description coming soon.",
-    "pt": "Descrição curta em breve."
-   }
-  },
-  {
-   "type": "image-portrait",
-   "file": "vinhos-10.jpg",
-   "alt": {
-    "en": "One wine, one story, project image 10",
-    "pt": "Um vinho, uma história, imagem do projeto 10"
-   }
-  },
-  {
    "type": "image-full",
-   "file": "vinhos-11.jpg",
-   "alt": {
-    "en": "One wine, one story, project image 11",
-    "pt": "Um vinho, uma história, imagem do projeto 11"
-   }
+   "items": [
+    {
+     "src": "vinhos-09.jpg",
+     "alt": {
+      "en": "One wine, one story, project image 8",
+      "pt": "Um vinho, uma história, imagem do projeto 8"
+     },
+     "caption": {
+      "en": "Image caption coming soon.",
+      "pt": "Legenda da imagem em breve."
+     }
+    }
+   ]
+  },
+  {
+   "type": "image-pair",
+   "items": [
+    {
+     "src": "vinhos-10.jpg",
+     "alt": {
+      "en": "One wine, one story, project image 9",
+      "pt": "Um vinho, uma história, imagem do projeto 9"
+     },
+     "caption": {
+      "en": "Image caption coming soon.",
+      "pt": "Legenda da imagem em breve."
+     }
+    },
+    {
+     "src": "vinhos-11.jpg",
+     "alt": {
+      "en": "One wine, one story, project image 10",
+      "pt": "Um vinho, uma história, imagem do projeto 10"
+     },
+     "caption": {
+      "en": "Image caption coming soon.",
+      "pt": "Legenda da imagem em breve."
+     }
+    }
+   ]
   }
  ]
 }
