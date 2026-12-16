@@ -517,5 +517,5 @@ section{padding:var(--sec) 0}
 .proj{display:flex;flex-direction:column}
 .proj .proj-btn{align-self:flex-start;margin:18px 16px 0}
 .proj:hover .proj-btn{color:var(--navy)!important;border-color:var(--navy)!important}
-.proj .proj-btn:hover,.proj .proj-btn:focus-visible{background:var(--navy)!important;color:#fff!important;border-color:var(--navy)!important}
+.proj .proj-btn:hover,.proj .proj-btn:focus-visible,.proj:hover .proj-btn:hover{background:transparent!important;color:var(--green)!important;border-color:var(--green)!important}
 @media(max-width:760px){.proj .proj-btn{margin:16px 12px 0}}
