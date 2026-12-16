@@ -63,19 +63,24 @@
    ]
   },
   {
-   "type": "image-pair",
+   "type": "image-portrait",
    "items": [
     {
      "src": "pinea-03.jpg",
      "alt": {
-      "en": "Pinea Construtora, project image 2",
-      "pt": "Pinea Construtora, imagem do projeto 2"
+      "en": "Pinea Construtora Instagram profile on a phone screen, with the symbol as the profile picture",
+      "pt": "Perfil da Pinea Construtora no Instagram na tela de um celular, com o símbolo como foto de perfil"
      },
      "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
+      "en": "From the construction site sign to the phone screen",
+      "pt": "Da placa de obra à tela do celular"
      }
-    },
+    }
+   ]
+  },
+  {
+   "type": "image-pair",
+   "items": [
     {
      "src": "pinea-04.jpg",
      "alt": {
@@ -86,12 +91,7 @@
       "en": "Image caption coming soon.",
       "pt": "Legenda da imagem em breve."
      }
-    }
-   ]
-  },
-  {
-   "type": "image-portrait",
-   "items": [
+    },
     {
      "src": "pinea-05.jpg",
      "alt": {

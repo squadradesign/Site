@@ -13,7 +13,11 @@ SIZES = {'full': (2400, 1350), 'pair': (1200, 1200), 'portrait': (1200, 1500)}
 src, name, kind = sys.argv[1], sys.argv[2], sys.argv[3]
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 out = os.path.join(root, 'assets', 'projects', name)
-im = ImageOps.exif_transpose(Image.open(src)).convert('RGB')
+im = ImageOps.exif_transpose(Image.open(src))
+if im.mode in ('RGBA', 'LA', 'P'):  # transparent corners become the page color
+    im = im.convert('RGBA'); bg = Image.new('RGBA', im.size, (251, 252, 255, 255))
+    im = Image.alpha_composite(bg, im)
+im = im.convert('RGB')
 W, H = SIZES[kind]
 scale = min(1, im.width / W, im.height / H)  # never upscale
 W, H = round(W * scale), round(H * scale)
