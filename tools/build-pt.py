@@ -34,6 +34,8 @@ T = {
  'Gifts &amp; Events / Packaging Design': 'Presentes e Eventos / Design de Embalagens',
  'Psychology / Brand Identity': 'Psicologia / Identidade Visual',
  'Image coming soon': 'Imagem em breve',
+ 'Presentation': 'Apresentações',
+ 'View project': 'Ver projeto',
  # nav / footer
  'Work': 'Projetos', 'Studio': 'Estúdio', 'Services': 'Serviços', 'Contact': 'Contato',
  'Start a project': 'Começar um projeto',

@@ -513,3 +513,9 @@ section{padding:var(--sec) 0}
 .proj:hover{background:var(--orange);border-color:var(--orange)}
 .proj:hover h3{color:var(--navy)}
 @media(max-width:760px){.proj-tag{top:12px;right:12px}.proj h3{margin:18px 12px 0}}
+/* work: view project button */
+.proj{display:flex;flex-direction:column}
+.proj .proj-btn{align-self:flex-start;margin:18px 16px 0}
+.proj:hover .proj-btn{color:var(--navy)!important;border-color:var(--navy)!important}
+.proj .proj-btn:hover,.proj .proj-btn:focus-visible{background:var(--navy)!important;color:#fff!important;border-color:var(--navy)!important}
+@media(max-width:760px){.proj .proj-btn{margin:16px 12px 0}}

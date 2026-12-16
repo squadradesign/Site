@@ -37,3 +37,4 @@
  });}
  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);else window.addEventListener('load',fit);
 })();
+document.querySelectorAll('.proj-btn[href="#"]').forEach(a=>a.addEventListener('click',e=>e.preventDefault()));
