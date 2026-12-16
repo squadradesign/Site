@@ -526,3 +526,6 @@ section{padding:var(--sec) 0}
 .designer-row .portrait{aspect-ratio:456/460;height:auto;object-fit:cover;object-position:50% 40%;background:var(--navy)}
 @media(max-width:1100px){.designer-row{grid-template-columns:1fr 1fr;gap:40px}}
 @media(max-width:760px){.designer-row{grid-template-columns:1fr;gap:28px}.designer-row .portrait{aspect-ratio:4/3;object-position:50% 22%}}
+/* studio: designer photo on the left (desktop/tablet) */
+@media(min-width:761px){.designer-row{grid-template-columns:456px 1fr}.designer-row picture{order:-1}}
+@media(min-width:761px) and (max-width:1100px){.designer-row{grid-template-columns:1fr 1fr}}
