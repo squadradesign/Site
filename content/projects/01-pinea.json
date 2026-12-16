@@ -95,19 +95,24 @@
    ]
   },
   {
-   "type": "image-pair",
+   "type": "image-full",
    "items": [
     {
      "src": "pinea-05.jpg",
      "alt": {
-      "en": "Pinea Construtora, project image 4",
-      "pt": "Pinea Construtora, imagem do projeto 4"
+      "en": "White hard hat with the Pinea logo, next to a business card, an envelope and a pen with the brand",
+      "pt": "Capacete branco com o logo da Pinea, ao lado de cartão de visita, envelope e caneta com a marca"
      },
      "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
+      "en": "Hard hat, business card, envelope and pen: the same brand on every everyday piece.",
+      "pt": "Capacete, cartão, envelope e caneta: a mesma marca em cada peça do dia a dia."
      }
-    },
+    }
+   ]
+  },
+  {
+   "type": "image-pair",
+   "items": [
     {
      "src": "pinea-06.jpg",
      "alt": {
@@ -118,12 +123,7 @@
       "en": "Image caption coming soon.",
       "pt": "Legenda da imagem em breve."
      }
-    }
-   ]
-  },
-  {
-   "type": "image-full",
-   "items": [
+    },
     {
      "src": "pinea-07.jpg",
      "alt": {
@@ -138,7 +138,7 @@
    ]
   },
   {
-   "type": "image-pair",
+   "type": "image-full",
    "items": [
     {
      "src": "pinea-08.jpg",
@@ -150,7 +150,12 @@
       "en": "Image caption coming soon.",
       "pt": "Legenda da imagem em breve."
      }
-    },
+    }
+   ]
+  },
+  {
+   "type": "image-pair",
+   "items": [
     {
      "src": "pinea-09.jpg",
      "alt": {
@@ -161,12 +166,7 @@
       "en": "Image caption coming soon.",
       "pt": "Legenda da imagem em breve."
      }
-    }
-   ]
-  },
-  {
-   "type": "image-full",
-   "items": [
+    },
     {
      "src": "pinea-10.jpg",
      "alt": {
@@ -181,24 +181,13 @@
    ]
   },
   {
-   "type": "image-pair",
+   "type": "image-full",
    "items": [
     {
      "src": "pinea-11.jpg",
      "alt": {
       "en": "Pinea Construtora, project image 10",
       "pt": "Pinea Construtora, imagem do projeto 10"
-     },
-     "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
-     }
-    },
-    {
-     "src": "pinea-12.jpg",
-     "alt": {
-      "en": "Pinea Construtora, project image 11",
-      "pt": "Pinea Construtora, imagem do projeto 11"
      },
      "caption": {
       "en": "Image caption coming soon.",
