@@ -14,7 +14,10 @@ src, name, kind = sys.argv[1], sys.argv[2], sys.argv[3]
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 out = os.path.join(root, 'assets', 'projects', name)
 im = ImageOps.exif_transpose(Image.open(src)).convert('RGB')
-im = ImageOps.fit(im, SIZES[kind], Image.LANCZOS)
+W, H = SIZES[kind]
+if im.width < W:  # never upscale: keep the proportion at the original width
+    W, H = im.width, round(im.width * H / W)
+im = ImageOps.fit(im, (W, H), Image.LANCZOS)
 q = 85
 while True:
     im.save(out, 'JPEG', quality=q, progressive=True, optimize=True)
