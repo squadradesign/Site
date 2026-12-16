@@ -114,14 +114,14 @@
    "type": "image-pair",
    "items": [
     {
-     "src": "pinea-06.jpg",
+     "src": "pinea-06-brand-line.jpg",
      "alt": {
-      "en": "Pinea Construtora, project image 5",
-      "pt": "Pinea Construtora, imagem do projeto 5"
+      "en": "Modern house with a sloped roof under a blue sky, with the line Esculpindo sonhos que ultrapassam gerações in large white letters",
+      "pt": "Casa moderna com telhado inclinado sob céu azul, com a frase Esculpindo sonhos que ultrapassam gerações em letras brancas grandes"
      },
      "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
+      "en": "Over the photo, the brand line gets strong, easy-to-read letters.",
+      "pt": "Sobre a foto, a frase da marca ganha letras fortes e fáceis de ler."
      }
     },
     {
@@ -135,7 +135,8 @@
       "pt": "Legenda da imagem em breve."
      }
     }
-   ]
+   ],
+   "ratio": "4:3"
   },
   {
    "type": "image-full",

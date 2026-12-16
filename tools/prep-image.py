@@ -2,14 +2,14 @@
 """Prepares a project image: crops to the right proportion, resizes,
 saves JPG (quality 85, under 500 KB) and a WebP copy in assets/projects/.
 
-    python3 tools/prep-image.py <photo> <name.jpg> <full|pair|portrait>
+    python3 tools/prep-image.py <photo> <name.jpg> <full|pair|portrait|43>
 
-full = 16:9 2400x1350 (cover and image-full) · pair = 1:1 1200x1200 · portrait = 4:5 1200x1500
+full = 16:9 2400x1350 (cover and image-full) · pair = 1:1 1200x1200 · portrait = 4:5 1200x1500 · 43 = 4:3 1600x1200
 """
 import os, sys
 from PIL import Image, ImageOps
 
-SIZES = {'full': (2400, 1350), 'pair': (1200, 1200), 'portrait': (1200, 1500)}
+SIZES = {'full': (2400, 1350), 'pair': (1200, 1200), 'portrait': (1200, 1500), '43': (1600, 1200)}
 src, name, kind = sys.argv[1], sys.argv[2], sys.argv[3]
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 out = os.path.join(root, 'assets', 'projects', name)

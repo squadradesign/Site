@@ -34,10 +34,13 @@ PÁGINAS DOS PROJETOS (cases)
   overview (parágrafos) e gallery: lista de blocos (type = image-full,
   image-pair ou image-portrait) com items; cada item tem src, alt e caption
   em EN e PT. O número (01, 02...) é gerado automaticamente.
+  Opcional: "ratio": "4:3" (ou 16:9, 1:1, 4:5) no bloco ou no item muda a proporção.
+  Use nomes de arquivo novos e descritivos (ex.: pinea-06-brand-line.jpg) ao trocar uma
+  imagem, para o navegador não mostrar a versão antiga guardada em cache.
 - Depois de editar um JSON (ou uma página EN), rode:  python3 tools/build-pt.py
   (gera pt/ e, no fim, projects/ e pt/projects/).
 - Imagens: coloque em assets/projects/ com o nome que está no JSON
   (ex.: pinea-01-cover.jpg, pinea-02.jpg...). Para cortar e comprimir no padrão:
     python3 tools/prep-image.py foto.jpg pinea-01-cover.jpg full
-  (full = 16:9 2400x1350, pair = 1:1 1200x1200, portrait = 4:5 1200x1500)
+  (full = 16:9 2400x1350, pair = 1:1 1200x1200, portrait = 4:5 1200x1500, 43 = 4:3 1600x1200)
   Enquanto a imagem não existir, aparece uma caixa cinza-azulada na proporção certa.

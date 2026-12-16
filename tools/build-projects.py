@@ -30,6 +30,15 @@ DOTS = '<span class="d"><i></i><i></i><i></i></span>'
 RATIO = {'image-full': 'r169', 'image-portrait': 'r45', 'image-pair': 'r11'}
 
 
+RATIOS = {'16:9': 'r169', '1:1': 'r11', '4:5': 'r45', '4:3': 'r43'}
+
+
+def ratio_of(block, item):
+    # optional "ratio" on the item or the block (e.g. "4:3") overrides the type's default
+    r = item.get('ratio') or block.get('ratio')
+    return RATIOS[r] if r else RATIO[block['type']]
+
+
 def e(s):
     return html.escape(s, quote=True)
 
@@ -118,7 +127,7 @@ def page(p, allp, lang):
         for it in b['items']:
             n += 1
             figs.append('<figure class="g-fig">%s<figcaption><span class="g-num">%02d</span><span class="g-cap">%s</span></figcaption></figure>'
-                        % (picture(it['src'], it['alt'][lang], RATIO[b['type']], up), n, e(it['caption'][lang])))
+                        % (picture(it['src'], it['alt'][lang], ratio_of(b, it), up), n, e(it['caption'][lang])))
         g.append('<div class="g-%s">%s</div>' % (b['type'][6:], ''.join(figs)))
     out.append('<section class="case-gal"><div class="wrap"><div class="head"><span class="pill">%s</span></div>'
                '<div class="gallery">%s</div></div></section>' % (t['gallery_pill'], ''.join(g)))
