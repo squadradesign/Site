@@ -1,0 +1,150 @@
+{
+ "slug": "caseirinhos",
+ "order": 3,
+ "filter": "Packaging Design",
+ "tag": {
+  "en": "Bakery | Packaging Design",
+  "pt": "Padaria | Design de embalagens"
+ },
+ "title": {
+  "en": "Caseirinhos",
+  "pt": "Caseirinhos"
+ },
+ "summary": {
+  "en": "Short project summary coming soon.",
+  "pt": "Resumo curto do projeto em breve."
+ },
+ "client": {
+  "en": "Caseirinhos",
+  "pt": "Caseirinhos"
+ },
+ "services": {
+  "en": [
+   "Packaging Design"
+  ],
+  "pt": [
+   "Design de embalagens"
+  ]
+ },
+ "cover": {
+  "file": "caseirinhos-01-cover.jpg",
+  "alt": {
+   "en": "Caseirinhos, cover image",
+   "pt": "Caseirinhos, imagem de capa"
+  }
+ },
+ "overview": {
+  "en": [
+   "Paragraph 1 of the project story. Text coming soon.",
+   "Paragraph 2 of the project story. Text coming soon.",
+   "Paragraph 3 of the project story. Text coming soon."
+  ],
+  "pt": [
+   "Parágrafo 1 da história do projeto. Texto em breve.",
+   "Parágrafo 2 da história do projeto. Texto em breve.",
+   "Parágrafo 3 da história do projeto. Texto em breve."
+  ]
+ },
+ "gallery": [
+  {
+   "type": "image-full",
+   "file": "caseirinhos-02.jpg",
+   "alt": {
+    "en": "Caseirinhos, project image 2",
+    "pt": "Caseirinhos, imagem do projeto 2"
+   }
+  },
+  {
+   "type": "text-block",
+   "title": {
+    "en": "Mascot",
+    "pt": "Mascote"
+   },
+   "text": {
+    "en": "Short description coming soon.",
+    "pt": "Descrição curta em breve."
+   }
+  },
+  {
+   "type": "image-portrait",
+   "file": "caseirinhos-03.jpg",
+   "alt": {
+    "en": "Caseirinhos, project image 3",
+    "pt": "Caseirinhos, imagem do projeto 3"
+   }
+  },
+  {
+   "type": "image-pair",
+   "images": [
+    {
+     "file": "caseirinhos-04.jpg",
+     "alt": {
+      "en": "Caseirinhos, project image 4",
+      "pt": "Caseirinhos, imagem do projeto 4"
+     }
+    },
+    {
+     "file": "caseirinhos-05.jpg",
+     "alt": {
+      "en": "Caseirinhos, project image 5",
+      "pt": "Caseirinhos, imagem do projeto 5"
+     }
+    }
+   ]
+  },
+  {
+   "type": "image-full",
+   "file": "caseirinhos-06.jpg",
+   "alt": {
+    "en": "Caseirinhos, project image 6",
+    "pt": "Caseirinhos, imagem do projeto 6"
+   }
+  },
+  {
+   "type": "image-portrait",
+   "file": "caseirinhos-07.jpg",
+   "alt": {
+    "en": "Caseirinhos, project image 7",
+    "pt": "Caseirinhos, imagem do projeto 7"
+   }
+  },
+  {
+   "type": "text-block",
+   "title": {
+    "en": "Icons",
+    "pt": "Ícones"
+   },
+   "text": {
+    "en": "Short description coming soon.",
+    "pt": "Descrição curta em breve."
+   }
+  },
+  {
+   "type": "image-pair",
+   "images": [
+    {
+     "file": "caseirinhos-08.jpg",
+     "alt": {
+      "en": "Caseirinhos, project image 8",
+      "pt": "Caseirinhos, imagem do projeto 8"
+     }
+    },
+    {
+     "file": "caseirinhos-09.jpg",
+     "alt": {
+      "en": "Caseirinhos, project image 9",
+      "pt": "Caseirinhos, imagem do projeto 9"
+     }
+    }
+   ]
+  },
+  {
+   "type": "image-full",
+   "file": "caseirinhos-10.jpg",
+   "alt": {
+    "en": "Caseirinhos, project image 10",
+    "pt": "Caseirinhos, imagem do projeto 10"
+   }
+  }
+ ]
+}

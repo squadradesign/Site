@@ -1,0 +1,128 @@
+{
+ "slug": "graphic-design-project",
+ "order": 6,
+ "filter": "Graphic Design",
+ "tag": {
+  "en": "Graphic Design",
+  "pt": "Design gráfico"
+ },
+ "title": {
+  "en": "Graphic Design Project",
+  "pt": "Projeto de Design Gráfico"
+ },
+ "summary": {
+  "en": "Short project summary coming soon.",
+  "pt": "Resumo curto do projeto em breve."
+ },
+ "client": {
+  "en": "Coming soon",
+  "pt": "Em breve"
+ },
+ "services": {
+  "en": [
+   "Graphic Design"
+  ],
+  "pt": [
+   "Design gráfico"
+  ]
+ },
+ "cover": {
+  "file": "graphic-01-cover.jpg",
+  "alt": {
+   "en": "Graphic Design Project, cover image",
+   "pt": "Projeto de Design Gráfico, imagem de capa"
+  }
+ },
+ "overview": {
+  "en": [
+   "Paragraph 1 of the project story. Text coming soon.",
+   "Paragraph 2 of the project story. Text coming soon.",
+   "Paragraph 3 of the project story. Text coming soon."
+  ],
+  "pt": [
+   "Parágrafo 1 da história do projeto. Texto em breve.",
+   "Parágrafo 2 da história do projeto. Texto em breve.",
+   "Parágrafo 3 da história do projeto. Texto em breve."
+  ]
+ },
+ "gallery": [
+  {
+   "type": "image-full",
+   "file": "graphic-02.jpg",
+   "alt": {
+    "en": "Graphic Design Project, project image 2",
+    "pt": "Projeto de Design Gráfico, imagem do projeto 2"
+   }
+  },
+  {
+   "type": "image-pair",
+   "images": [
+    {
+     "file": "graphic-03.jpg",
+     "alt": {
+      "en": "Graphic Design Project, project image 3",
+      "pt": "Projeto de Design Gráfico, imagem do projeto 3"
+     }
+    },
+    {
+     "file": "graphic-04.jpg",
+     "alt": {
+      "en": "Graphic Design Project, project image 4",
+      "pt": "Projeto de Design Gráfico, imagem do projeto 4"
+     }
+    }
+   ]
+  },
+  {
+   "type": "image-portrait",
+   "file": "graphic-05.jpg",
+   "alt": {
+    "en": "Graphic Design Project, project image 5",
+    "pt": "Projeto de Design Gráfico, imagem do projeto 5"
+   }
+  },
+  {
+   "type": "image-portrait",
+   "file": "graphic-06.jpg",
+   "alt": {
+    "en": "Graphic Design Project, project image 6",
+    "pt": "Projeto de Design Gráfico, imagem do projeto 6"
+   }
+  },
+  {
+   "type": "image-full",
+   "file": "graphic-07.jpg",
+   "alt": {
+    "en": "Graphic Design Project, project image 7",
+    "pt": "Projeto de Design Gráfico, imagem do projeto 7"
+   }
+  },
+  {
+   "type": "image-pair",
+   "images": [
+    {
+     "file": "graphic-08.jpg",
+     "alt": {
+      "en": "Graphic Design Project, project image 8",
+      "pt": "Projeto de Design Gráfico, imagem do projeto 8"
+     }
+    },
+    {
+     "file": "graphic-09.jpg",
+     "alt": {
+      "en": "Graphic Design Project, project image 9",
+      "pt": "Projeto de Design Gráfico, imagem do projeto 9"
+     }
+    }
+   ]
+  },
+  {
+   "type": "image-full",
+   "file": "graphic-10.jpg",
+   "alt": {
+    "en": "Graphic Design Project, project image 10",
+    "pt": "Projeto de Design Gráfico, imagem do projeto 10"
+   }
+  }
+ ]
+}

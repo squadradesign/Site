@@ -1,0 +1,24 @@
+#!/usr/bin/env python3
+"""Prepares a project image: crops to the right proportion, resizes,
+saves JPG (quality 85, under 500 KB) and a WebP copy in assets/projects/.
+
+    python3 tools/prep-image.py <photo> <name.jpg> <full|pair|portrait>
+
+full = 16:9 2400x1350 (cover and image-full) · pair = 1:1 1200x1200 · portrait = 4:5 1200x1500
+"""
+import os, sys
+from PIL import Image, ImageOps
+
+SIZES = {'full': (2400, 1350), 'pair': (1200, 1200), 'portrait': (1200, 1500)}
+src, name, kind = sys.argv[1], sys.argv[2], sys.argv[3]
+root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+out = os.path.join(root, 'assets', 'projects', name)
+im = ImageOps.exif_transpose(Image.open(src)).convert('RGB')
+im = ImageOps.fit(im, SIZES[kind], Image.LANCZOS)
+q = 85
+while True:
+    im.save(out, 'JPEG', quality=q, progressive=True, optimize=True)
+    if os.path.getsize(out) < 500 * 1024 or q <= 60: break
+    q -= 5
+im.save(os.path.splitext(out)[0] + '.webp', 'WEBP', quality=80)
+print(out, os.path.getsize(out) // 1024, 'KB, quality', q)

@@ -27,3 +27,16 @@ Depois de mudar qualquer página em inglês, rode na raiz do repositório:
    python3 tools/build-pt.py
 Os textos em português ficam em tools/build-pt.py (listas T e RAW). Frase nova em inglês precisa ganhar a tradução lá.
 O seletor EN/PT fica no menu, ao lado de "Start a project".
+
+PÁGINAS DOS PROJETOS (cases)
+- Conteúdo: content/projects/NN-slug.json (um arquivo por case, textos EN e PT).
+  Campos: slug, order, filter, tag, title, summary, client, services, cover,
+  overview (parágrafos), gallery (blocos image-full, image-pair, image-portrait,
+  text-block) e alt de cada imagem em EN e PT.
+- Depois de editar um JSON (ou uma página EN), rode:  python3 tools/build-pt.py
+  (gera pt/ e, no fim, projects/ e pt/projects/).
+- Imagens: coloque em assets/projects/ com o nome que está no JSON
+  (ex.: pinea-01-cover.jpg, pinea-02.jpg...). Para cortar e comprimir no padrão:
+    python3 tools/prep-image.py foto.jpg pinea-01-cover.jpg full
+  (full = 16:9 2400x1350, pair = 1:1 1200x1200, portrait = 4:5 1200x1500)
+  Enquanto a imagem não existir, aparece uma caixa cinza-azulada na proporção certa.

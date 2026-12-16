@@ -1,0 +1,155 @@
+#!/usr/bin/env python3
+"""Builds the project (case) pages from content/projects/*.json.
+
+    EN: projects/<slug>.html      PT: pt/projects/<slug>.html
+
+Navigation, CTA and footer are copied from studio.html / pt/studio.html,
+so run tools/build-pt.py first (it calls this script at the end).
+
+Images go in assets/projects/ with the file names used in the JSON
+(e.g. pinea-01-cover.jpg). A .webp with the same name is used when present.
+While an image file does not exist, a blue-grey box with the right
+proportion is shown instead.
+"""
+import glob, html, json, os, re
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DOMAIN = 'https://squadradsgn.com.br'
+
+L = {
+ 'en': {'client': 'Client', 'services': 'Services', 'overview': 'Project overview',
+        'gallery': 'Selected moments from the work', 'next': 'Next project',
+        'continue': 'Continue exploring the work', 'back': 'Back to all projects',
+        'view': 'View project',
+        'words': ['Strategy', 'Identity', 'Packaging', 'Craft', 'Clarity', 'Character']},
+ 'pt': {'client': 'Cliente', 'services': 'Serviços', 'overview': 'Visão geral',
+        'gallery': 'Momentos selecionados do projeto', 'next': 'Próximo projeto',
+        'continue': 'Continue explorando os projetos', 'back': 'Voltar para todos os projetos',
+        'view': 'Ver projeto',
+        'words': ['Estratégia', 'Identidade', 'Embalagem', 'Ofício', 'Clareza', 'Personalidade']},
+}
+DOTS = '<span class="d"><i></i><i></i><i></i></span>'
+RATIO = {'image-full': 'r169', 'image-portrait': 'r45', 'pair': 'r11'}
+
+
+def e(s):
+    return html.escape(s, quote=True)
+
+
+def picture(file, alt, ratio, up):
+    """Image if the file exists in assets/projects/, else a placeholder box."""
+    path = os.path.join(ROOT, 'assets', 'projects', file)
+    if not os.path.exists(path):
+        return '<div class="cph %s" role="img" aria-label="%s"></div>' % (ratio, e(alt))
+    src = up + 'assets/projects/' + file
+    webp = os.path.splitext(path)[0] + '.webp'
+    img = '<img class="case-img %s" src="%s" alt="%s" loading="lazy">' % (ratio, src, e(alt))
+    if os.path.exists(webp):
+        return '<picture><source srcset="%s" type="image/webp">%s</picture>' % (os.path.splitext(src)[0] + '.webp', img)
+    return img
+
+
+def shell(lang):
+    src = os.path.join(ROOT, 'studio.html' if lang == 'en' else 'pt/studio.html')
+    s = open(src, encoding='utf-8').read()
+    head = s[:s.index('<section class="page-hero')]
+    rib = s.index('<div class="ribbon"')
+    cta = s.rindex('<section>', 0, rib)
+    tail = s[cta:rib] + '<div class="ribbon" aria-hidden="true"><span class="sh l"></span><span class="sh r"></span><div class="track"></div></div>' + s[s.index('<footer', rib):]
+    star = re.search(r'<b><svg.*?</svg></b>', s[rib:], re.S).group(0)
+    return head, tail, star
+
+
+def prefix(s):
+    # pages live one folder deeper: every relative link gets ../
+    return re.sub(r'(href|src|srcset)="(?!https?:|mailto:|tel:|#|/|data:)', r'\1="../', s)
+
+
+def card(p, lang, i, up_assets):
+    t = L[lang]
+    cov = p['cover']
+    path = os.path.join(ROOT, 'assets', 'projects', cov['file'])
+    img = picture(cov['file'], cov['alt'][lang], '', up_assets).replace('class="case-img "', 'class="case-img"') if os.path.exists(path) else ''
+    return ('<article class="proj"><div class="proj-img v%d">%s<span class="pill white proj-tag">%s</span></div>'
+            '<h3>%s</h3><a class="btn sm out white proj-btn" href="%s.html">%s%s</a></article>'
+            % (i % 3, img, e(p['tag'][lang]), e(p['title'][lang]), p['slug'], t['view'], DOTS))
+
+
+def page(p, allp, lang):
+    t = L[lang]
+    head, tail, star = shell(lang)
+    up = '../' if lang == 'en' else '../../'   # from the page to the site root
+    title = p['title'][lang]
+    desc = p['summary'][lang]
+    en_url = '%s/projects/%s.html' % (DOMAIN, p['slug'])
+    pt_url = '%s/pt/projects/%s.html' % (DOMAIN, p['slug'])
+
+    head = prefix(head)
+    head = re.sub(r'<title>.*?</title>', '<title>%s — Squadra</title>' % e(title), head)
+    head = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="%s">' % e(desc), head)
+    head = re.sub(r'<link rel="alternate" hreflang="en" href="[^"]*">', '<link rel="alternate" hreflang="en" href="%s">' % en_url, head)
+    head = re.sub(r'<link rel="alternate" hreflang="pt-BR" href="[^"]*">', '<link rel="alternate" hreflang="pt-BR" href="%s">' % pt_url, head)
+    head = re.sub(r'<meta property="og:url" content="[^"]*">', '<meta property="og:url" content="%s">' % (en_url if lang == 'en' else pt_url), head)
+    head = re.sub(r'<meta property="og:title" content="[^"]*">', '<meta property="og:title" content="%s — Squadra">' % e(title), head)
+    head = re.sub(r'<meta property="og:description" content="[^"]*">', '<meta property="og:description" content="%s">' % e(desc), head)
+    head = head.replace(' class=on>', '>').replace('work.html">', 'work.html" class=on>', 1)
+    if lang == 'en':
+        sw = '<a href="%s.html" class="on" aria-current="true">EN</a><span>/</span><a href="../pt/projects/%s.html" hreflang="pt-BR">PT</a>' % (p['slug'], p['slug'])
+    else:
+        sw = '<a href="../../projects/%s.html" hreflang="en">EN</a><span>/</span><a href="%s.html" class="on" aria-current="true">PT</a>' % (p['slug'], p['slug'])
+    head = re.sub(r'<div class="lang">.*?</div>', '<div class="lang">%s</div>' % sw, head, count=1, flags=re.S)
+
+    out = [head]
+    # 2. hero
+    out.append('<section class="page-hero case-hero guides"><span class="pill eyebrow">%s</span><div class="wrap">'
+               '<h1>%s</h1><p class="lead">%s</p><dl class="case-meta"><div><dt>%s</dt><dd>%s</dd></div>'
+               '<div><dt>%s</dt><dd>%s</dd></div></dl></div></section>'
+               % (e(p['tag'][lang]), e(title), e(desc), t['client'], e(p['client'][lang]),
+                  t['services'], ' · '.join(e(x) for x in p['services'][lang])))
+    # 3. cover
+    out.append('<section class="case-cover"><div class="wrap">%s</div></section>'
+               % picture(p['cover']['file'], p['cover']['alt'][lang], 'r169', up))
+    # 4. overview
+    out.append('<section class="case-ov-s"><div class="wrap case-ov"><h2>%s</h2><div class="case-text">%s</div></div></section>'
+               % (t['overview'], ''.join('<p>%s</p>' % e(x) for x in p['overview'][lang])))
+    # 5. ticker (one per page)
+    words = ''.join('<span>%s</span>%s' % (w, star) for w in t['words'])
+    out.append('<div class="ticker" aria-hidden="true"><div class="marq">%s</div></div>' % (words * 4))
+    # 6. gallery
+    g = []
+    for b in p['gallery']:
+        ty = b['type']
+        if ty in ('image-full', 'image-portrait'):
+            g.append('<div class="g-%s">%s</div>' % (ty[6:], picture(b['file'], b['alt'][lang], RATIO[ty], up)))
+        elif ty == 'image-pair':
+            g.append('<div class="g-pair">%s</div>' % ''.join(picture(i['file'], i['alt'][lang], 'r11', up) for i in b['images']))
+        elif ty == 'text-block':
+            g.append('<div class="g-text"><h3>%s</h3><p>%s</p></div>' % (e(b['title'][lang]), e(b['text'][lang])))
+    out.append('<section class="case-gal"><div class="wrap"><div class="head"><div class="trow"><h2>%s</h2></div></div>'
+               '<div class="gallery">%s</div></div></section>' % (t['gallery'], ''.join(g)))
+    # 7. next projects (circular)
+    k = [x['slug'] for x in allp].index(p['slug'])
+    nxt = [allp[(k + 1) % len(allp)], allp[(k + 2) % len(allp)]]
+    out.append('<section class="case-next"><div class="wrap"><div class="head"><span class="pill">%s</span>'
+               '<div class="trow"><h2>%s</h2></div></div><div class="grid g2 next-grid">%s</div>'
+               '<div class="btns" style="margin-top:40px"><a class="btn out" href="%s">%s%s</a></div></div></section>'
+               % (t['next'], t['continue'], ''.join(card(x, lang, allp.index(x), up) for x in nxt),
+                  '../work.html', t['back'], DOTS))
+    # 8. CTA + footer
+    out.append(prefix(tail))
+    s = ''.join(out)
+    return s
+
+
+def main():
+    allp = sorted((json.load(open(f, encoding='utf-8')) for f in glob.glob(os.path.join(ROOT, 'content', 'projects', '*.json'))),
+                  key=lambda x: x['order'])
+    for lang, d in (('en', 'projects'), ('pt', 'pt/projects')):
+        os.makedirs(os.path.join(ROOT, d), exist_ok=True)
+        for p in allp:
+            open(os.path.join(ROOT, d, p['slug'] + '.html'), 'w', encoding='utf-8').write(page(p, allp, lang))
+    print('projects updated:', ', '.join(p['slug'] for p in allp))
+
+
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,169 @@
+{
+ "slug": "andre-gustavo",
+ "order": 5,
+ "filter": "Brand Identity",
+ "tag": {
+  "en": "Psychology | Brand Identity",
+  "pt": "Psicologia | Identidade visual"
+ },
+ "title": {
+  "en": "André Gustavo",
+  "pt": "André Gustavo"
+ },
+ "summary": {
+  "en": "Short project summary coming soon.",
+  "pt": "Resumo curto do projeto em breve."
+ },
+ "client": {
+  "en": "André Gustavo",
+  "pt": "André Gustavo"
+ },
+ "services": {
+  "en": [
+   "Brand Identity"
+  ],
+  "pt": [
+   "Identidade visual"
+  ]
+ },
+ "cover": {
+  "file": "andre-01-cover.jpg",
+  "alt": {
+   "en": "André Gustavo, cover image",
+   "pt": "André Gustavo, imagem de capa"
+  }
+ },
+ "overview": {
+  "en": [
+   "Paragraph 1 of the project story. Text coming soon.",
+   "Paragraph 2 of the project story. Text coming soon.",
+   "Paragraph 3 of the project story. Text coming soon."
+  ],
+  "pt": [
+   "Parágrafo 1 da história do projeto. Texto em breve.",
+   "Parágrafo 2 da história do projeto. Texto em breve.",
+   "Parágrafo 3 da história do projeto. Texto em breve."
+  ]
+ },
+ "gallery": [
+  {
+   "type": "image-full",
+   "file": "andre-02.jpg",
+   "alt": {
+    "en": "André Gustavo, project image 2",
+    "pt": "André Gustavo, imagem do projeto 2"
+   }
+  },
+  {
+   "type": "text-block",
+   "title": {
+    "en": "Symbol",
+    "pt": "Símbolo"
+   },
+   "text": {
+    "en": "Short description coming soon.",
+    "pt": "Descrição curta em breve."
+   }
+  },
+  {
+   "type": "image-portrait",
+   "file": "andre-03.jpg",
+   "alt": {
+    "en": "André Gustavo, project image 3",
+    "pt": "André Gustavo, imagem do projeto 3"
+   }
+  },
+  {
+   "type": "image-pair",
+   "images": [
+    {
+     "file": "andre-04.jpg",
+     "alt": {
+      "en": "André Gustavo, project image 4",
+      "pt": "André Gustavo, imagem do projeto 4"
+     }
+    },
+    {
+     "file": "andre-05.jpg",
+     "alt": {
+      "en": "André Gustavo, project image 5",
+      "pt": "André Gustavo, imagem do projeto 5"
+     }
+    }
+   ]
+  },
+  {
+   "type": "image-full",
+   "file": "andre-06.jpg",
+   "alt": {
+    "en": "André Gustavo, project image 6",
+    "pt": "André Gustavo, imagem do projeto 6"
+   }
+  },
+  {
+   "type": "image-portrait",
+   "file": "andre-07.jpg",
+   "alt": {
+    "en": "André Gustavo, project image 7",
+    "pt": "André Gustavo, imagem do projeto 7"
+   }
+  },
+  {
+   "type": "text-block",
+   "title": {
+    "en": "Colors",
+    "pt": "Cores"
+   },
+   "text": {
+    "en": "Short description coming soon.",
+    "pt": "Descrição curta em breve."
+   }
+  },
+  {
+   "type": "image-pair",
+   "images": [
+    {
+     "file": "andre-08.jpg",
+     "alt": {
+      "en": "André Gustavo, project image 8",
+      "pt": "André Gustavo, imagem do projeto 8"
+     }
+    },
+    {
+     "file": "andre-09.jpg",
+     "alt": {
+      "en": "André Gustavo, project image 9",
+      "pt": "André Gustavo, imagem do projeto 9"
+     }
+    }
+   ]
+  },
+  {
+   "type": "text-block",
+   "title": {
+    "en": "Typography",
+    "pt": "Tipografia"
+   },
+   "text": {
+    "en": "Short description coming soon.",
+    "pt": "Descrição curta em breve."
+   }
+  },
+  {
+   "type": "image-portrait",
+   "file": "andre-10.jpg",
+   "alt": {
+    "en": "André Gustavo, project image 10",
+    "pt": "André Gustavo, imagem do projeto 10"
+   }
+  },
+  {
+   "type": "image-full",
+   "file": "andre-11.jpg",
+   "alt": {
+    "en": "André Gustavo, project image 11",
+    "pt": "André Gustavo, imagem do projeto 11"
+   }
+  }
+ ]
+}

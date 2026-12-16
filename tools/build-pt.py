@@ -28,11 +28,11 @@ T = {
  'Poster for a psychology practice, framed on a dark blue wall': 'Pôster de um consultório de psicologia, emoldurado em uma parede azul-escura',
  'Caseirinhos bread packaging on a breakfast table': 'Embalagens de pão Caseirinhos em uma mesa de café da manhã',
  'Pinea Construtora sign in front of a building under construction': 'Placa da Pinea Construtora em frente a um prédio em construção',
- 'Construction | Brand Identity': 'Construção | Identidade Visual',
- 'Kidswear | Brand Identity': 'Moda infantil | Identidade Visual',
- 'Bakery | Packaging Design': 'Padaria | Design de Embalagens',
- 'Gifts &amp; Events | Packaging Design': 'Presentes e Eventos | Design de Embalagens',
- 'Psychology | Brand Identity': 'Psicologia | Identidade Visual',
+ 'Construction | Brand Identity': 'Construção | Identidade visual',
+ 'Kidswear | Brand Identity': 'Moda infantil | Identidade visual',
+ 'Bakery | Packaging Design': 'Padaria | Design de embalagens',
+ 'Gifts &amp; Events | Packaging Design': 'Presentes e eventos | Design de embalagens',
+ 'Psychology | Brand Identity': 'Psicologia | Identidade visual',
  'Image coming soon': 'Imagem em breve',
  'Presentation': 'Apresentações',
  'View project': 'Ver projeto',
@@ -223,6 +223,8 @@ def main():
             if t in T and T[t] != t: left.add(t)
     print('pt/ updated:', ', '.join(PAGES))
     if left: print('Not translated:', left)
+    import runpy
+    runpy.run_path(os.path.join(root, 'tools', 'build-projects.py'), run_name='__main__')
 
 if __name__ == '__main__':
     main()

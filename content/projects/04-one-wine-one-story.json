@@ -1,0 +1,169 @@
+{
+ "slug": "one-wine-one-story",
+ "order": 4,
+ "filter": "Packaging Design",
+ "tag": {
+  "en": "Gifts & Events | Packaging Design",
+  "pt": "Presentes e eventos | Design de embalagens"
+ },
+ "title": {
+  "en": "One wine, one story",
+  "pt": "Um vinho, uma história"
+ },
+ "summary": {
+  "en": "Short project summary coming soon.",
+  "pt": "Resumo curto do projeto em breve."
+ },
+ "client": {
+  "en": "Smartek Life, FAB Áudio e Vídeo, Pinea Construtora",
+  "pt": "Smartek Life, FAB Áudio e Vídeo, Pinea Construtora"
+ },
+ "services": {
+  "en": [
+   "Packaging Design"
+  ],
+  "pt": [
+   "Design de embalagens"
+  ]
+ },
+ "cover": {
+  "file": "vinhos-01-cover.jpg",
+  "alt": {
+   "en": "One wine, one story, cover image",
+   "pt": "Um vinho, uma história, imagem de capa"
+  }
+ },
+ "overview": {
+  "en": [
+   "Paragraph 1 of the project story. Text coming soon.",
+   "Paragraph 2 of the project story. Text coming soon.",
+   "Paragraph 3 of the project story. Text coming soon."
+  ],
+  "pt": [
+   "Parágrafo 1 da história do projeto. Texto em breve.",
+   "Parágrafo 2 da história do projeto. Texto em breve.",
+   "Parágrafo 3 da história do projeto. Texto em breve."
+  ]
+ },
+ "gallery": [
+  {
+   "type": "image-full",
+   "file": "vinhos-02.jpg",
+   "alt": {
+    "en": "One wine, one story, project image 2",
+    "pt": "Um vinho, uma história, imagem do projeto 2"
+   }
+  },
+  {
+   "type": "text-block",
+   "title": {
+    "en": "Smartek Life",
+    "pt": "Smartek Life"
+   },
+   "text": {
+    "en": "Short description coming soon.",
+    "pt": "Descrição curta em breve."
+   }
+  },
+  {
+   "type": "image-portrait",
+   "file": "vinhos-03.jpg",
+   "alt": {
+    "en": "One wine, one story, project image 3",
+    "pt": "Um vinho, uma história, imagem do projeto 3"
+   }
+  },
+  {
+   "type": "image-pair",
+   "images": [
+    {
+     "file": "vinhos-04.jpg",
+     "alt": {
+      "en": "One wine, one story, project image 4",
+      "pt": "Um vinho, uma história, imagem do projeto 4"
+     }
+    },
+    {
+     "file": "vinhos-05.jpg",
+     "alt": {
+      "en": "One wine, one story, project image 5",
+      "pt": "Um vinho, uma história, imagem do projeto 5"
+     }
+    }
+   ]
+  },
+  {
+   "type": "image-full",
+   "file": "vinhos-06.jpg",
+   "alt": {
+    "en": "One wine, one story, project image 6",
+    "pt": "Um vinho, uma história, imagem do projeto 6"
+   }
+  },
+  {
+   "type": "image-portrait",
+   "file": "vinhos-07.jpg",
+   "alt": {
+    "en": "One wine, one story, project image 7",
+    "pt": "Um vinho, uma história, imagem do projeto 7"
+   }
+  },
+  {
+   "type": "text-block",
+   "title": {
+    "en": "FAB Áudio e Vídeo",
+    "pt": "FAB Áudio e Vídeo"
+   },
+   "text": {
+    "en": "Short description coming soon.",
+    "pt": "Descrição curta em breve."
+   }
+  },
+  {
+   "type": "image-pair",
+   "images": [
+    {
+     "file": "vinhos-08.jpg",
+     "alt": {
+      "en": "One wine, one story, project image 8",
+      "pt": "Um vinho, uma história, imagem do projeto 8"
+     }
+    },
+    {
+     "file": "vinhos-09.jpg",
+     "alt": {
+      "en": "One wine, one story, project image 9",
+      "pt": "Um vinho, uma história, imagem do projeto 9"
+     }
+    }
+   ]
+  },
+  {
+   "type": "text-block",
+   "title": {
+    "en": "Pinea Construtora",
+    "pt": "Pinea Construtora"
+   },
+   "text": {
+    "en": "Short description coming soon.",
+    "pt": "Descrição curta em breve."
+   }
+  },
+  {
+   "type": "image-portrait",
+   "file": "vinhos-10.jpg",
+   "alt": {
+    "en": "One wine, one story, project image 10",
+    "pt": "Um vinho, uma história, imagem do projeto 10"
+   }
+  },
+  {
+   "type": "image-full",
+   "file": "vinhos-11.jpg",
+   "alt": {
+    "en": "One wine, one story, project image 11",
+    "pt": "Um vinho, uma história, imagem do projeto 11"
+   }
+  }
+ ]
+}

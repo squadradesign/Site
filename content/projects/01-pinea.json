@@ -1,0 +1,169 @@
+{
+ "slug": "pinea",
+ "order": 1,
+ "filter": "Brand Identity",
+ "tag": {
+  "en": "Construction | Brand Identity",
+  "pt": "Construção | Identidade visual"
+ },
+ "title": {
+  "en": "Pinea Construtora",
+  "pt": "Pinea Construtora"
+ },
+ "summary": {
+  "en": "Short project summary coming soon.",
+  "pt": "Resumo curto do projeto em breve."
+ },
+ "client": {
+  "en": "Pinea Construtora",
+  "pt": "Pinea Construtora"
+ },
+ "services": {
+  "en": [
+   "Brand Identity"
+  ],
+  "pt": [
+   "Identidade visual"
+  ]
+ },
+ "cover": {
+  "file": "pinea-01-cover.jpg",
+  "alt": {
+   "en": "Pinea Construtora, cover image",
+   "pt": "Pinea Construtora, imagem de capa"
+  }
+ },
+ "overview": {
+  "en": [
+   "Paragraph 1 of the project story. Text coming soon.",
+   "Paragraph 2 of the project story. Text coming soon.",
+   "Paragraph 3 of the project story. Text coming soon."
+  ],
+  "pt": [
+   "Parágrafo 1 da história do projeto. Texto em breve.",
+   "Parágrafo 2 da história do projeto. Texto em breve.",
+   "Parágrafo 3 da história do projeto. Texto em breve."
+  ]
+ },
+ "gallery": [
+  {
+   "type": "image-full",
+   "file": "pinea-02.jpg",
+   "alt": {
+    "en": "Pinea Construtora, project image 2",
+    "pt": "Pinea Construtora, imagem do projeto 2"
+   }
+  },
+  {
+   "type": "text-block",
+   "title": {
+    "en": "Symbol",
+    "pt": "Símbolo"
+   },
+   "text": {
+    "en": "Short description coming soon.",
+    "pt": "Descrição curta em breve."
+   }
+  },
+  {
+   "type": "image-portrait",
+   "file": "pinea-03.jpg",
+   "alt": {
+    "en": "Pinea Construtora, project image 3",
+    "pt": "Pinea Construtora, imagem do projeto 3"
+   }
+  },
+  {
+   "type": "image-pair",
+   "images": [
+    {
+     "file": "pinea-04.jpg",
+     "alt": {
+      "en": "Pinea Construtora, project image 4",
+      "pt": "Pinea Construtora, imagem do projeto 4"
+     }
+    },
+    {
+     "file": "pinea-05.jpg",
+     "alt": {
+      "en": "Pinea Construtora, project image 5",
+      "pt": "Pinea Construtora, imagem do projeto 5"
+     }
+    }
+   ]
+  },
+  {
+   "type": "image-full",
+   "file": "pinea-06.jpg",
+   "alt": {
+    "en": "Pinea Construtora, project image 6",
+    "pt": "Pinea Construtora, imagem do projeto 6"
+   }
+  },
+  {
+   "type": "image-portrait",
+   "file": "pinea-07.jpg",
+   "alt": {
+    "en": "Pinea Construtora, project image 7",
+    "pt": "Pinea Construtora, imagem do projeto 7"
+   }
+  },
+  {
+   "type": "text-block",
+   "title": {
+    "en": "Colors",
+    "pt": "Cores"
+   },
+   "text": {
+    "en": "Short description coming soon.",
+    "pt": "Descrição curta em breve."
+   }
+  },
+  {
+   "type": "image-pair",
+   "images": [
+    {
+     "file": "pinea-08.jpg",
+     "alt": {
+      "en": "Pinea Construtora, project image 8",
+      "pt": "Pinea Construtora, imagem do projeto 8"
+     }
+    },
+    {
+     "file": "pinea-09.jpg",
+     "alt": {
+      "en": "Pinea Construtora, project image 9",
+      "pt": "Pinea Construtora, imagem do projeto 9"
+     }
+    }
+   ]
+  },
+  {
+   "type": "text-block",
+   "title": {
+    "en": "Typography",
+    "pt": "Tipografia"
+   },
+   "text": {
+    "en": "Short description coming soon.",
+    "pt": "Descrição curta em breve."
+   }
+  },
+  {
+   "type": "image-portrait",
+   "file": "pinea-10.jpg",
+   "alt": {
+    "en": "Pinea Construtora, project image 10",
+    "pt": "Pinea Construtora, imagem do projeto 10"
+   }
+  },
+  {
+   "type": "image-full",
+   "file": "pinea-11.jpg",
+   "alt": {
+    "en": "Pinea Construtora, project image 11",
+    "pt": "Pinea Construtora, imagem do projeto 11"
+   }
+  }
+ ]
+}

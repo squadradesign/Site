@@ -1,0 +1,150 @@
+{
+ "slug": "mini-mates",
+ "order": 2,
+ "filter": "Brand Identity",
+ "tag": {
+  "en": "Kidswear | Brand Identity",
+  "pt": "Moda infantil | Identidade visual"
+ },
+ "title": {
+  "en": "Mini Mates",
+  "pt": "Mini Mates"
+ },
+ "summary": {
+  "en": "Short project summary coming soon.",
+  "pt": "Resumo curto do projeto em breve."
+ },
+ "client": {
+  "en": "Mini Mates",
+  "pt": "Mini Mates"
+ },
+ "services": {
+  "en": [
+   "Brand Identity"
+  ],
+  "pt": [
+   "Identidade visual"
+  ]
+ },
+ "cover": {
+  "file": "minimates-01-cover.jpg",
+  "alt": {
+   "en": "Mini Mates, cover image",
+   "pt": "Mini Mates, imagem de capa"
+  }
+ },
+ "overview": {
+  "en": [
+   "Paragraph 1 of the project story. Text coming soon.",
+   "Paragraph 2 of the project story. Text coming soon.",
+   "Paragraph 3 of the project story. Text coming soon."
+  ],
+  "pt": [
+   "Parágrafo 1 da história do projeto. Texto em breve.",
+   "Parágrafo 2 da história do projeto. Texto em breve.",
+   "Parágrafo 3 da história do projeto. Texto em breve."
+  ]
+ },
+ "gallery": [
+  {
+   "type": "image-full",
+   "file": "minimates-02.jpg",
+   "alt": {
+    "en": "Mini Mates, project image 2",
+    "pt": "Mini Mates, imagem do projeto 2"
+   }
+  },
+  {
+   "type": "text-block",
+   "title": {
+    "en": "Mascot",
+    "pt": "Mascote"
+   },
+   "text": {
+    "en": "Short description coming soon.",
+    "pt": "Descrição curta em breve."
+   }
+  },
+  {
+   "type": "image-portrait",
+   "file": "minimates-03.jpg",
+   "alt": {
+    "en": "Mini Mates, project image 3",
+    "pt": "Mini Mates, imagem do projeto 3"
+   }
+  },
+  {
+   "type": "image-pair",
+   "images": [
+    {
+     "file": "minimates-04.jpg",
+     "alt": {
+      "en": "Mini Mates, project image 4",
+      "pt": "Mini Mates, imagem do projeto 4"
+     }
+    },
+    {
+     "file": "minimates-05.jpg",
+     "alt": {
+      "en": "Mini Mates, project image 5",
+      "pt": "Mini Mates, imagem do projeto 5"
+     }
+    }
+   ]
+  },
+  {
+   "type": "image-full",
+   "file": "minimates-06.jpg",
+   "alt": {
+    "en": "Mini Mates, project image 6",
+    "pt": "Mini Mates, imagem do projeto 6"
+   }
+  },
+  {
+   "type": "image-portrait",
+   "file": "minimates-07.jpg",
+   "alt": {
+    "en": "Mini Mates, project image 7",
+    "pt": "Mini Mates, imagem do projeto 7"
+   }
+  },
+  {
+   "type": "text-block",
+   "title": {
+    "en": "Stationery",
+    "pt": "Papelaria"
+   },
+   "text": {
+    "en": "Short description coming soon.",
+    "pt": "Descrição curta em breve."
+   }
+  },
+  {
+   "type": "image-pair",
+   "images": [
+    {
+     "file": "minimates-08.jpg",
+     "alt": {
+      "en": "Mini Mates, project image 8",
+      "pt": "Mini Mates, imagem do projeto 8"
+     }
+    },
+    {
+     "file": "minimates-09.jpg",
+     "alt": {
+      "en": "Mini Mates, project image 9",
+      "pt": "Mini Mates, imagem do projeto 9"
+     }
+    }
+   ]
+  },
+  {
+   "type": "image-full",
+   "file": "minimates-10.jpg",
+   "alt": {
+    "en": "Mini Mates, project image 10",
+    "pt": "Mini Mates, imagem do projeto 10"
+   }
+  }
+ ]
+}
