@@ -497,11 +497,6 @@ section{padding:var(--sec) 0}
 .stack .c1.photo img{object-position:75% 30%}
 .stack .c2.photo img{object-position:40% 50%}
 .stack .c3.photo img{object-position:80% 50%}
-/* hero: photos shown whole (4:5), no navy border */
-.stack .c.photo{border:0;height:auto;aspect-ratio:4/5;background:transparent;border-radius:22px;box-shadow:0 18px 40px rgba(7,20,35,.28)}
-.stack .c.photo img{border-radius:22px;object-fit:contain}
-.stack .c1.photo{width:44%;left:0;top:16%}
-.stack .c2.photo{width:44%;right:0;left:auto;top:8%}
-.stack .c3.photo{width:50%;left:25%;top:4%}
-.stack{height:440px}
-@media(max-width:1100px){.stack{height:440px}}
+/* hero: no navy border around the project photos */
+.stack .c.photo{border:0;box-shadow:0 18px 40px rgba(7,20,35,.28)}
+.stack .c.photo img{border-radius:26px}
