@@ -128,7 +128,8 @@ def page(p, allp, lang):
             n += 1
             figs.append('<figure class="g-fig">%s<figcaption><span class="g-num">%02d</span><span class="g-cap">%s</span></figcaption></figure>'
                         % (picture(it['src'], it['alt'][lang], ratio_of(b, it), up), n, e(it['caption'][lang])))
-        g.append('<div class="g-%s">%s</div>' % (b['type'][6:], ''.join(figs)))
+        cls = b['type'][6:] + (' ' + b['layout'] if b.get('layout') else '')
+        g.append('<div class="g-%s">%s</div>' % (cls, ''.join(figs)))
     out.append('<section class="case-gal"><div class="wrap"><div class="head"><span class="pill">%s</span></div>'
                '<div class="gallery">%s</div></div></section>' % (t['gallery_pill'], ''.join(g)))
     # 7. next projects (circular)

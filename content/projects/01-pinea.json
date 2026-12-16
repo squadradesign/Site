@@ -122,7 +122,8 @@
      "caption": {
       "en": "Over the photo, the brand line gets strong, easy-to-read letters.",
       "pt": "Sobre a foto, a frase da marca ganha letras fortes e fáceis de ler."
-     }
+     },
+     "ratio": "4:3"
     },
     {
      "src": "pinea-07.jpg",
@@ -133,10 +134,11 @@
      "caption": {
       "en": "Image caption coming soon.",
       "pt": "Legenda da imagem em breve."
-     }
+     },
+     "ratio": "4:5"
     }
    ],
-   "ratio": "4:3"
+   "layout": "bento"
   },
   {
    "type": "image-full",
