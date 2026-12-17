@@ -36,6 +36,7 @@ T = {
  'Image coming soon': 'Imagem em breve',
  'Presentation': 'Apresentações',
  'View project': 'Ver projeto',
+ 'André, psychologist': 'André, psicólogo',
  "Child smiling as he receives a Mini Mates shopping bag with the bear mascot in a kids' clothing store": 'Criança sorrindo ao receber uma sacola da Mini Mates com o mascote urso em uma loja de roupa infantil',
  'Pinea Construtora site sign on a concrete building under construction': 'Placa de obra da Pinea Construtora em um prédio de concreto em construção',
  'One wine, one story': 'Um vinho, uma história',
