@@ -29,7 +29,7 @@ T = {
  'Caseirinhos bread packaging on a breakfast table': 'Embalagens de pão Caseirinhos em uma mesa de café da manhã',
  'Pinea Construtora sign in front of a building under construction': 'Placa da Pinea Construtora em frente a um prédio em construção',
  'Construction | Brand Identity': 'Construção | Identidade visual',
- 'Kidswear | Brand Identity': 'Moda infantil | Identidade visual',
+ 'Kidswear | Brand Identity': 'Vestuário infantil | Identidade visual',
  'Bakery | Packaging Design': 'Padaria | Design de embalagens',
  'Gifts &amp; Events | Packaging Design': 'Presentes e eventos | Design de embalagens',
  'Psychology | Brand Identity': 'Psicologia | Identidade visual',
