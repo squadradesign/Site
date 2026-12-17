@@ -11,19 +11,23 @@
   "pt": "Um vinho, uma história"
  },
  "summary": {
-  "en": "Short project summary coming soon.",
-  "pt": "Resumo curto do projeto em breve."
+  "en": "A good gift tells who gave it",
+  "pt": "Presente bom é aquele que conta quem deu"
  },
  "client": {
-  "en": "Smartek Life, FAB Áudio e Vídeo, Pinea Construtora",
-  "pt": "Smartek Life, FAB Áudio e Vídeo, Pinea Construtora"
+  "en": "Various clients",
+  "pt": "Vários clientes"
  },
  "services": {
   "en": [
-   "Packaging Design"
+   "Custom labels",
+   "Packaging design",
+   "Legal information on the back"
   ],
   "pt": [
-   "Design de embalagens"
+   "Rótulos personalizados",
+   "Design de embalagens",
+   "Informações legais no verso"
   ]
  },
  "cover": {
@@ -35,14 +39,12 @@
  },
  "overview": {
   "en": [
-   "Paragraph 1 of the project story. Text coming soon.",
-   "Paragraph 2 of the project story. Text coming soon.",
-   "Paragraph 3 of the project story. Text coming soon."
+   "A good gift tells who gave it. With that idea, Squadra turned wine bottles into messages, so couples, companies and clients could give something meaningful at weddings, celebrations, special events and project handovers.",
+   "Each one gets a label in its own identity. On the front, the story of the giver appears with all its personality. On the back, the legal information sits in place, meeting what the rules require, but written in the same visual language. The bottle is still wine, and it also carries the mark of whoever is giving it."
   ],
   "pt": [
-   "Parágrafo 1 da história do projeto. Texto em breve.",
-   "Parágrafo 2 da história do projeto. Texto em breve.",
-   "Parágrafo 3 da história do projeto. Texto em breve."
+   "Presente bom é aquele que conta quem deu. Foi com essa ideia que a Squadra transformou garrafas de vinho em mensagem, para casais, empresas e clientes presentearem quem importa em casamentos, comemorações, eventos especiais e entregas de projeto.",
+   "Para cada um, um rótulo na sua própria identidade. Na frente, a história de quem presenteia aparece com toda a personalidade. No verso, as informações legais ficam no lugar, cumprindo o que a regra exige, mas escritas na mesma linguagem visual. A garrafa continua sendo vinho e também carrega a marca de quem presenteia."
   ]
  },
  "gallery": [
