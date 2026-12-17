@@ -38,3 +38,9 @@
  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);else window.addEventListener('load',fit);
 })();
 document.querySelectorAll('.proj-btn[href="#"]').forEach(a=>a.addEventListener('click',e=>e.preventDefault()));
+// whole project card opens the project (the button stays the keyboard/link target)
+document.querySelectorAll('.proj').forEach(c=>{const a=c.querySelector('.proj-btn');if(!a||a.getAttribute('href')==='#')return;
+ c.classList.add('linked');
+ c.addEventListener('click',e=>{if(e.target.closest('a'))return;
+  if(e.metaKey||e.ctrlKey)window.open(a.href,'_blank');else location.href=a.href;});
+ c.addEventListener('auxclick',e=>{if(e.button===1&&!e.target.closest('a'))window.open(a.href,'_blank');});});
