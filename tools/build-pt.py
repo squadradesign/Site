@@ -41,6 +41,7 @@ T = {
  "Child smiling as he receives a Mini Mates shopping bag with the bear mascot in a kids' clothing store": 'Criança sorrindo ao receber uma sacola da Mini Mates com o mascote urso em uma loja de roupa infantil',
  'Pinea Construtora site sign on a concrete building under construction': 'Placa de obra da Pinea Construtora em um prédio de concreto em construção',
  'One wine, one story': 'Um vinho, uma história',
+ 'Three wine bottles with custom labels for FAB Áudio e Vídeo, a wedding monogram and Pinea Construtora on a wooden table': 'Três garrafas de vinho com rótulos personalizados da FAB Áudio e Vídeo, de um casamento e da Pinea Construtora sobre uma mesa de madeira',
  'Graphic Design Project': 'Projeto de Design Gráfico',
  # nav / footer
  'Work': 'Projetos', 'Studio': 'Estúdio', 'Services': 'Serviços', 'Contact': 'Contato',
