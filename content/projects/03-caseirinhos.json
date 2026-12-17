@@ -11,8 +11,8 @@
   "pt": "Caseirinhos"
  },
  "summary": {
-  "en": "Short project summary coming soon.",
-  "pt": "Resumo curto do projeto em breve."
+  "en": "From the home oven",
+  "pt": "Do forno de casa"
  },
  "client": {
   "en": "Caseirinhos",
@@ -20,10 +20,16 @@
  },
  "services": {
   "en": [
-   "Packaging Design"
+   "Packaging design",
+   "Labels",
+   "Mascot",
+   "Brand"
   ],
   "pt": [
-   "Design de embalagens"
+   "Design de embalagens",
+   "Rótulos",
+   "Mascote",
+   "Marca"
   ]
  },
  "cover": {
