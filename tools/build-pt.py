@@ -25,6 +25,8 @@ T = {
  'Tell us about your project. We reply in one working day.': 'Conte sobre o seu projeto. Respondemos em um dia útil.',
  'Contact — Squadra': 'Contato — Squadra',
  'Portrait of the designer behind Squadra': 'Retrato da designer por trás da Squadra',
+ 'The designer behind Squadra sketching on a tablet': 'A designer por trás da Squadra desenhando em um tablet',
+ 'The designer behind Squadra working at the computer': 'A designer por trás da Squadra trabalhando no computador',
  'Poster for a psychology practice, framed on a dark blue wall': 'Pôster de um consultório de psicologia, emoldurado em uma parede azul-escura',
  'Caseirinhos bread packaging on a breakfast table': 'Embalagens de pão Caseirinhos em uma mesa de café da manhã',
  'Pinea Construtora sign in front of a building under construction': 'Placa da Pinea Construtora em frente a um prédio em construção',
