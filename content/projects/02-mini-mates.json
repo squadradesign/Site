@@ -100,7 +100,8 @@
    ]
   },
   {
-   "type": "image-portrait",
+   "type": "image-pair",
+   "layout": "bento-r",
    "items": [
     {
      "src": "minimates-04-tags.jpg",
@@ -111,13 +112,9 @@
      "caption": {
       "en": "Playful letters that stay easy to read, even in the care instructions.",
       "pt": "Letras que brincam, mas continuam fáceis de ler, até nas instruções de cuidado."
-     }
-    }
-   ]
-  },
-  {
-   "type": "image-full",
-   "items": [
+     },
+     "ratio": "4:5"
+    },
     {
      "src": "minimates-05-tshirt-colors.jpg",
      "ratio": "4:3",

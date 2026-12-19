@@ -574,5 +574,6 @@ section{padding:var(--sec) 0}
 .g-full .g-cap{max-width:760px}
 .r43{aspect-ratio:4/3}
 .g-pair.bento{grid-template-columns:minmax(0,5fr) minmax(0,3fr)}
-@media(max-width:760px){.g-pair.bento{grid-template-columns:minmax(0,1fr)}}
+.g-pair.bento-r{grid-template-columns:minmax(0,3fr) minmax(0,5fr)}
+@media(max-width:760px){.g-pair.bento,.g-pair.bento-r{grid-template-columns:minmax(0,1fr)}}
 .proj.linked{cursor:pointer}

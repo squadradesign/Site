@@ -36,6 +36,7 @@ PÁGINAS DOS PROJETOS (cases)
   em EN e PT. O número (01, 02...) é gerado automaticamente.
   Opcional: "ratio": "4:3" (ou 16:9, 1:1, 4:5) no bloco ou no item muda a proporção.
   Opcional: "layout": "bento" num image-pair deixa a 1ª imagem maior (use 4:3 na 1ª e 4:5 na 2ª).
+  "layout": "bento-r" faz o inverso: a 2ª imagem fica maior (use 4:5 na 1ª e 4:3 na 2ª).
   Use nomes de arquivo novos e descritivos (ex.: pinea-06-brand-line.jpg) ao trocar uma
   imagem, para o navegador não mostrar a versão antiga guardada em cache.
 - Depois de editar um JSON (ou uma página EN), rode:  python3 tools/build-pt.py
