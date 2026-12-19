@@ -60,14 +60,14 @@
    "type": "image-full",
    "items": [
     {
-     "src": "minimates-02.jpg",
+     "src": "minimates-02-storefront.jpg",
      "alt": {
-      "en": "Mini Mates, project image 1",
-      "pt": "Mini Mates, imagem do projeto 1"
+      "en": "Mini Mates storefront with colorful letters on the facade and the bear mascot waving next to the shop window",
+      "pt": "Fachada da Mini Mates com letras coloridas e o mascote urso acenando ao lado da vitrine"
      },
      "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
+      "en": "From the storefront to the door, Mate welcomes the family.",
+      "pt": "Da fachada à porta, o Mate recebe a família."
      }
     }
    ]
