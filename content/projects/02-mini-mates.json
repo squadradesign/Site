@@ -149,41 +149,14 @@
    "type": "image-full",
    "items": [
     {
-     "src": "minimates-09.jpg",
+     "src": "minimates-07-social-media.jpg",
      "alt": {
-      "en": "Mini Mates, project image 7",
-      "pt": "Mini Mates, imagem do projeto 7"
+      "en": "Mini Mates Instagram profile on a phone next to three posts of children playing alongside the illustrated bear",
+      "pt": "Perfil da Mini Mates no Instagram em um celular ao lado de três posts de crianças brincando com o urso ilustrado"
      },
      "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
-     }
-    }
-   ]
-  },
-  {
-   "type": "image-pair",
-   "items": [
-    {
-     "src": "minimates-10.jpg",
-     "alt": {
-      "en": "Mini Mates, project image 8",
-      "pt": "Mini Mates, imagem do projeto 8"
-     },
-     "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
-     }
-    },
-    {
-     "src": "minimates-11.jpg",
-     "alt": {
-      "en": "Mini Mates, project image 9",
-      "pt": "Mini Mates, imagem do projeto 9"
-     },
-     "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
+      "en": "On social media, Mate keeps kids company through every moment of the day.",
+      "pt": "Nas redes, o Mate acompanha as crianças em cada momento do dia."
      }
     }
    ]
