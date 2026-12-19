@@ -76,6 +76,17 @@
    "type": "image-pair",
    "items": [
     {
+     "src": "minimates-02-ecommerce-box.jpg",
+     "alt": {
+      "en": "Open Mini Mates e-commerce box with the logo and the waving bear on the side, holding a package wrapped in printed tissue paper",
+      "pt": "Caixa de e-commerce da Mini Mates aberta, com o logo e o urso acenando na lateral, guardando um pacote em papel de seda estampado"
+     },
+     "caption": {
+      "en": "On the e-commerce box, Mate peeks out before the order is even opened.",
+      "pt": "Na caixa do e-commerce, o Mate já espia antes de o pedido ser aberto."
+     }
+    },
+    {
      "src": "minimates-03-tissue-paper.jpg",
      "alt": {
       "en": "Package wrapped in tissue paper printed with the Mini Mates bear and sealed with a round logo sticker",
@@ -84,17 +95,6 @@
      "caption": {
       "en": "The printed tissue paper turns the wrapping into a gift.",
       "pt": "O papel de seda estampado transforma o embrulho em presente."
-     }
-    },
-    {
-     "src": "minimates-04.jpg",
-     "alt": {
-      "en": "Mini Mates, project image 3",
-      "pt": "Mini Mates, imagem do projeto 3"
-     },
-     "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
      }
     }
    ]
