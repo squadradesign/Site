@@ -103,14 +103,14 @@
    "type": "image-full",
    "items": [
     {
-     "src": "minimates-04-placeholder.jpg",
+     "src": "minimates-04-online-store.jpg",
      "alt": {
-      "en": "Mini Mates, project image 4",
-      "pt": "Mini Mates, imagem do projeto 4"
+      "en": "Laptop showing the Mini Mates online store, with the waving bear and round photos of children in each T-shirt color",
+      "pt": "Notebook com a loja online da Mini Mates, com o urso acenando e fotos redondas de crianças em cada cor de camiseta"
      },
      "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
+      "en": "In the online store, each color has a name and a child to wear it.",
+      "pt": "Na loja online, cada cor tem nome e uma criança para vesti-la."
      }
     }
    ]
