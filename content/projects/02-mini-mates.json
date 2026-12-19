@@ -76,14 +76,14 @@
    "type": "image-pair",
    "items": [
     {
-     "src": "minimates-03.jpg",
+     "src": "minimates-03-tissue-paper.jpg",
      "alt": {
-      "en": "Mini Mates, project image 2",
-      "pt": "Mini Mates, imagem do projeto 2"
+      "en": "Package wrapped in tissue paper printed with the Mini Mates bear and sealed with a round logo sticker",
+      "pt": "Pacote embrulhado em papel de seda estampado com o urso da Mini Mates e fechado com um adesivo redondo da marca"
      },
      "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
+      "en": "The printed tissue paper turns the wrapping into a gift.",
+      "pt": "O papel de seda estampado transforma o embrulho em presente."
      }
     },
     {
