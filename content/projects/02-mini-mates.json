@@ -100,21 +100,25 @@
    ]
   },
   {
-   "type": "image-pair",
-   "layout": "bento-r",
+   "type": "image-full",
    "items": [
     {
-     "src": "minimates-04-tags.jpg",
+     "src": "minimates-04-placeholder.jpg",
      "alt": {
-      "en": "Light blue kids T-shirt with a Mini Mates neck label and two hang tags, one round with the colorful logo and one with composition and care instructions",
-      "pt": "Camiseta infantil azul-clara com etiqueta da Mini Mates na gola e dois tags, um redondo com o logo colorido e outro com composição e instruções de cuidado"
+      "en": "Mini Mates, project image 4",
+      "pt": "Mini Mates, imagem do projeto 4"
      },
      "caption": {
-      "en": "Playful letters that stay easy to read, even in the care instructions.",
-      "pt": "Letras que brincam, mas continuam fáceis de ler, até nas instruções de cuidado."
-     },
-     "ratio": "4:5"
-    },
+      "en": "Image caption coming soon.",
+      "pt": "Legenda da imagem em breve."
+     }
+    }
+   ]
+  },
+  {
+   "type": "image-pair",
+   "layout": "bento",
+   "items": [
     {
      "src": "minimates-05-tshirt-colors.jpg",
      "ratio": "4:3",
@@ -123,36 +127,21 @@
       "pt": "Camisetas infantis em cores suaves em cabides de madeira ao lado de uma camiseta creme com o urso da Mini Mates bordado espiando do bolso"
      },
      "caption": {
-      "en": "Colors named after summer afternoons, light enough to dress any piece.",
-      "pt": "Cores com nome de tarde de verão, leves o bastante para vestir qualquer peça."
-     }
-    }
-   ]
-  },
-  {
-   "type": "image-pair",
-   "items": [
-    {
-     "src": "minimates-07.jpg",
-     "alt": {
-      "en": "Mini Mates, project image 6",
-      "pt": "Mini Mates, imagem do projeto 6"
-     },
-     "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
+      "en": "Each color has a name and a childhood memory.",
+      "pt": "Cada cor tem nome e memória de infância."
      }
     },
     {
-     "src": "minimates-08.jpg",
+     "src": "minimates-06-tags.jpg",
      "alt": {
-      "en": "Mini Mates, project image 7",
-      "pt": "Mini Mates, imagem do projeto 7"
+      "en": "Light blue kids T-shirt with a Mini Mates neck label and two hang tags, one round with the colorful logo and one with composition and care instructions",
+      "pt": "Camiseta infantil azul-clara com etiqueta da Mini Mates na gola e dois tags, um redondo com o logo colorido e outro com composição e instruções de cuidado"
      },
      "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
-     }
+      "en": "Rounded letters, as if hand-drawn by someone at play.",
+      "pt": "Letras arredondadas, como desenhadas à mão por quem está brincando."
+     },
+     "ratio": "4:5"
     }
    ]
   },
@@ -162,8 +151,8 @@
     {
      "src": "minimates-09.jpg",
      "alt": {
-      "en": "Mini Mates, project image 8",
-      "pt": "Mini Mates, imagem do projeto 8"
+      "en": "Mini Mates, project image 7",
+      "pt": "Mini Mates, imagem do projeto 7"
      },
      "caption": {
       "en": "Image caption coming soon.",
@@ -178,8 +167,8 @@
     {
      "src": "minimates-10.jpg",
      "alt": {
-      "en": "Mini Mates, project image 9",
-      "pt": "Mini Mates, imagem do projeto 9"
+      "en": "Mini Mates, project image 8",
+      "pt": "Mini Mates, imagem do projeto 8"
      },
      "caption": {
       "en": "Image caption coming soon.",
@@ -189,8 +178,8 @@
     {
      "src": "minimates-11.jpg",
      "alt": {
-      "en": "Mini Mates, project image 10",
-      "pt": "Mini Mates, imagem do projeto 10"
+      "en": "Mini Mates, project image 9",
+      "pt": "Mini Mates, imagem do projeto 9"
      },
      "caption": {
       "en": "Image caption coming soon.",
