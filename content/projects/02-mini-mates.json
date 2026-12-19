@@ -119,14 +119,15 @@
    "type": "image-full",
    "items": [
     {
-     "src": "minimates-06.jpg",
+     "src": "minimates-05-tshirt-colors.jpg",
+     "ratio": "4:3",
      "alt": {
-      "en": "Mini Mates, project image 5",
-      "pt": "Mini Mates, imagem do projeto 5"
+      "en": "Kids T-shirts in soft colors on wooden hangers next to a cream T-shirt with the embroidered Mini Mates bear peeking out of the pocket",
+      "pt": "Camisetas infantis em cores suaves em cabides de madeira ao lado de uma camiseta creme com o urso da Mini Mates bordado espiando do bolso"
      },
      "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
+      "en": "Colors named after summer afternoons, light enough to dress any piece.",
+      "pt": "Cores com nome de tarde de verão, leves o bastante para vestir qualquer peça."
      }
     }
    ]
