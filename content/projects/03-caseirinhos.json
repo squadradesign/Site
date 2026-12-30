@@ -136,49 +136,6 @@
      }
     }
    ]
-  },
-  {
-   "type": "image-full",
-   "items": [
-    {
-     "src": "caseirinhos-09.jpg",
-     "alt": {
-      "en": "Caseirinhos, project image 7",
-      "pt": "Caseirinhos, imagem do projeto 7"
-     },
-     "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
-     }
-    }
-   ]
-  },
-  {
-   "type": "image-pair",
-   "items": [
-    {
-     "src": "caseirinhos-10.jpg",
-     "alt": {
-      "en": "Caseirinhos, project image 8",
-      "pt": "Caseirinhos, imagem do projeto 8"
-     },
-     "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
-     }
-    },
-    {
-     "src": "caseirinhos-11.jpg",
-     "alt": {
-      "en": "Caseirinhos, project image 9",
-      "pt": "Caseirinhos, imagem do projeto 9"
-     },
-     "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
-     }
-    }
-   ]
   }
  ]
 }
