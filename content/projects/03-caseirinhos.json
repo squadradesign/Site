@@ -110,44 +110,29 @@
    ]
   },
   {
-   "type": "image-full",
-   "items": [
-    {
-     "src": "caseirinhos-06.jpg",
-     "alt": {
-      "en": "Caseirinhos, project image 5",
-      "pt": "Caseirinhos, imagem do projeto 5"
-     },
-     "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
-     }
-    }
-   ]
-  },
-  {
    "type": "image-pair",
+   "ratio": "4:5",
    "items": [
     {
-     "src": "caseirinhos-07.jpg",
+     "src": "caseirinhos-05-mascot-reading.jpg",
      "alt": {
-      "en": "Caseirinhos, project image 6",
-      "pt": "Caseirinhos, imagem do projeto 6"
+      "en": "Illustration of the Caseirinhos bun mascot in a chef hat reading an open book on a blue and orange background",
+      "pt": "Ilustração do mascote pãozinho do Caseirinhos de chapéu de chef lendo um livro aberto em fundo azul e laranja"
      },
      "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
+      "en": "The mascot changes pose and situation without losing his personality.",
+      "pt": "O mascote muda de pose e de situação sem perder a personalidade."
      }
     },
     {
-     "src": "caseirinhos-08.jpg",
+     "src": "caseirinhos-06-instagram-profile.jpg",
      "alt": {
-      "en": "Caseirinhos, project image 7",
-      "pt": "Caseirinhos, imagem do projeto 7"
+      "en": "Phone showing the Caseirinhos Instagram profile with the bun mascot as the profile picture",
+      "pt": "Celular com o perfil do Caseirinhos no Instagram, com o mascote pãozinho na foto de perfil"
      },
      "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
+      "en": "On social media, the mascot is the profile picture and the face of the brand.",
+      "pt": "Nas redes, o mascote é a foto de perfil e o rosto da marca."
      }
     }
    ]
@@ -158,8 +143,8 @@
     {
      "src": "caseirinhos-09.jpg",
      "alt": {
-      "en": "Caseirinhos, project image 8",
-      "pt": "Caseirinhos, imagem do projeto 8"
+      "en": "Caseirinhos, project image 7",
+      "pt": "Caseirinhos, imagem do projeto 7"
      },
      "caption": {
       "en": "Image caption coming soon.",
@@ -174,8 +159,8 @@
     {
      "src": "caseirinhos-10.jpg",
      "alt": {
-      "en": "Caseirinhos, project image 9",
-      "pt": "Caseirinhos, imagem do projeto 9"
+      "en": "Caseirinhos, project image 8",
+      "pt": "Caseirinhos, imagem do projeto 8"
      },
      "caption": {
       "en": "Image caption coming soon.",
@@ -185,8 +170,8 @@
     {
      "src": "caseirinhos-11.jpg",
      "alt": {
-      "en": "Caseirinhos, project image 10",
-      "pt": "Caseirinhos, imagem do projeto 10"
+      "en": "Caseirinhos, project image 9",
+      "pt": "Caseirinhos, imagem do projeto 9"
      },
      "caption": {
       "en": "Image caption coming soon.",
