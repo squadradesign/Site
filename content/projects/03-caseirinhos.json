@@ -111,10 +111,9 @@
   },
   {
    "type": "image-pair",
-   "ratio": "4:5",
    "items": [
     {
-     "src": "caseirinhos-05-mascot-reading.jpg",
+     "src": "caseirinhos-05-mascot-reading-full.jpg",
      "alt": {
       "en": "Illustration of the Caseirinhos bun mascot in a chef hat reading an open book on a blue and orange background",
       "pt": "Ilustração do mascote pãozinho do Caseirinhos de chapéu de chef lendo um livro aberto em fundo azul e laranja"
@@ -122,10 +121,11 @@
      "caption": {
       "en": "The mascot changes pose and situation without losing his personality.",
       "pt": "O mascote muda de pose e de situação sem perder a personalidade."
-     }
+     },
+     "ratio": "1710:2000"
     },
     {
-     "src": "caseirinhos-06-instagram-profile.jpg",
+     "src": "caseirinhos-06-instagram-profile-full.jpg",
      "alt": {
       "en": "Phone showing the Caseirinhos Instagram profile with the bun mascot as the profile picture",
       "pt": "Celular com o perfil do Caseirinhos no Instagram, com o mascote pãozinho na foto de perfil"
@@ -133,9 +133,11 @@
      "caption": {
       "en": "On social media, the mascot is the profile picture and the face of the brand.",
       "pt": "Nas redes, o mascote é a foto de perfil e o rosto da marca."
-     }
+     },
+     "ratio": "1254:2000"
     }
-   ]
+   ],
+   "layout": "fit"
   }
  ]
 }

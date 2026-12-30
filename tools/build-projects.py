@@ -36,7 +36,18 @@ RATIOS = {'16:9': 'r169', '1:1': 'r11', '4:5': 'r45', '4:3': 'r43'}
 def ratio_of(block, item):
     # optional "ratio" on the item or the block (e.g. "4:3") overrides the type's default
     r = item.get('ratio') or block.get('ratio')
+    if r and r not in RATIOS:  # any other "W:H" keeps the photo's own proportion
+        return 'rx" style="aspect-ratio:%s/%s' % tuple(r.split(':'))
     return RATIOS[r] if r else RATIO[block['type']]
+
+
+def fit_cols(block):
+    # "layout": "fit" on an image-pair: each column as wide as its image's proportion, so both share one height
+    fr = []
+    for i in block['items']:
+        w, h = (i.get('ratio') or block.get('ratio')).split(':')
+        fr.append('minmax(0,%.4ffr)' % (float(w) / float(h)))
+    return ' style="--cols:%s"' % ' '.join(fr)
 
 
 def e(s):
@@ -129,7 +140,7 @@ def page(p, allp, lang):
             figs.append('<figure class="g-fig">%s<figcaption><span class="g-num">%02d</span><span class="g-cap">%s</span></figcaption></figure>'
                         % (picture(it['src'], it['alt'][lang], ratio_of(b, it), up), n, e(it['caption'][lang])))
         cls = b['type'][6:] + (' ' + b['layout'] if b.get('layout') else '')
-        g.append('<div class="g-%s">%s</div>' % (cls, ''.join(figs)))
+        g.append('<div class="g-%s"%s>%s</div>' % (cls, fit_cols(b) if b.get('layout') == 'fit' else '', ''.join(figs)))
     out.append('<section class="case-gal"><div class="wrap"><div class="head"><span class="pill">%s</span></div>'
                '<div class="gallery">%s</div></div></section>' % (t['gallery_pill'], ''.join(g)))
     # 7. next projects (circular)
