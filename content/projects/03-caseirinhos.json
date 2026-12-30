@@ -70,25 +70,25 @@
    "type": "image-pair",
    "items": [
     {
-     "src": "caseirinhos-03.jpg",
+     "src": "caseirinhos-02-breakfast-milk.jpg",
      "alt": {
-      "en": "Caseirinhos, project image 2",
-      "pt": "Caseirinhos, imagem do projeto 2"
+      "en": "Hand taking a bun from an opened bag next to an orange Caseirinhos package, a glass of milk and butter on a wooden table",
+      "pt": "Mão pegando um pão de um pacote aberto ao lado da embalagem laranja do Caseirinhos, um copo de leite e manteiga sobre a mesa de madeira"
      },
      "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
+      "en": "From the package straight to the breakfast table, with milk and butter.",
+      "pt": "Do pacote direto para a mesa do café, com leite e manteiga."
      }
     },
     {
-     "src": "caseirinhos-04.jpg",
+     "src": "caseirinhos-03-lactose-free.jpg",
      "alt": {
-      "en": "Caseirinhos, project image 3",
-      "pt": "Caseirinhos, imagem do projeto 3"
+      "en": "Blue lactose-free Caseirinhos package on a breakfast table with bread and strawberry jam, a bowl of fruit and a cup of coffee",
+      "pt": "Embalagem azul sem lactose do Caseirinhos na mesa do café com pão e geleia de morango, uma tigela de frutas e uma xícara de café"
      },
      "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
+      "en": "On the lactose-free line, the bread goes to the table with jam and fruit.",
+      "pt": "Na linha sem lactose, o pão vai à mesa com geleia e fruta."
      }
     }
    ]
