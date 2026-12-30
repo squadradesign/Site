@@ -54,8 +54,8 @@
     {
      "src": "vinhos-01-corporate.jpg",
      "alt": {
-      "en": "One wine, one story, project image 1",
-      "pt": "Um vinho, uma história, imagem do projeto 1"
+      "en": "Bottle of wine with a black FAB Áudio e Vídeo label next to a glass of red wine on a restaurant table",
+      "pt": "Garrafa de vinho com rótulo preto da FAB Áudio e Vídeo ao lado de uma taça de vinho tinto na mesa de um restaurante"
      },
      "title": {
       "en": "Corporate",
@@ -74,8 +74,8 @@
     {
      "src": "vinhos-02-wedding.jpg",
      "alt": {
-      "en": "One wine, one story, project image 2",
-      "pt": "Um vinho, uma história, imagem do projeto 2"
+      "en": "Wine bottle with a cream label, gold monogram, date and chapel name in an open gift box with a satin ribbon",
+      "pt": "Garrafa de vinho com rótulo creme, monograma dourado, data e nome da capela em uma caixa de presente aberta com fita de cetim"
      },
      "title": {
       "en": "Wedding",
@@ -93,10 +93,10 @@
    "type": "image-side",
    "items": [
     {
-     "src": "vinhos-03-construction.jpg",
+     "src": "vinhos-03-clients.jpg",
      "alt": {
-      "en": "One wine, one story, project image 3",
-      "pt": "Um vinho, uma história, imagem do projeto 3"
+      "en": "Wine bottle with a Pinea Construtora label in an open navy gift box, next to rolled-up plans and a key",
+      "pt": "Garrafa de vinho com rótulo da Pinea Construtora em uma caixa de presente azul-marinho aberta, ao lado de plantas enroladas e uma chave"
      },
      "title": {
       "en": "Clients",
