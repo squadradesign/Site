@@ -94,17 +94,17 @@
    ]
   },
   {
-   "type": "image-portrait",
+   "type": "image-full",
    "items": [
     {
-     "src": "caseirinhos-05.jpg",
+     "src": "caseirinhos-04-mascot-kitchen.jpg",
      "alt": {
-      "en": "Caseirinhos, project image 4",
-      "pt": "Caseirinhos, imagem do projeto 4"
+      "en": "Caseirinhos bun mascot in a chef hat rolling out dough in a kitchen, next to the orange and blue bread packages",
+      "pt": "Mascote pãozinho do Caseirinhos de chapéu de chef abrindo massa com rolo na cozinha, ao lado das embalagens laranja e azul"
      },
      "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
+      "en": "Making dough, skateboarding or playing, the mascot brings the brand to life.",
+      "pt": "Fazendo massa, andando de skate ou jogando, o mascote dá vida à marca."
      }
     }
    ]
