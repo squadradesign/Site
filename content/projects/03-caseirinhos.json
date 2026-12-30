@@ -54,14 +54,14 @@
    "type": "image-full",
    "items": [
     {
-     "src": "caseirinhos-02.jpg",
+     "src": "caseirinhos-01-back-label.jpg",
      "alt": {
-      "en": "Caseirinhos, project image 1",
-      "pt": "Caseirinhos, imagem do projeto 1"
+      "en": "Back of two Caseirinhos bread packages, one orange and one blue, with nutrition table, ingredients and the bun mascot playing",
+      "pt": "Verso de duas embalagens de pão Caseirinhos, uma laranja e uma azul, com tabela nutricional, ingredientes e o mascote pãozinho brincando"
      },
      "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
+      "en": "On the back, the nutrition table and ingredients stay clear without losing the look.",
+      "pt": "No verso, tabela nutricional e ingredientes ficam claros sem tirar o visual."
      }
     }
    ]
@@ -94,17 +94,17 @@
    ]
   },
   {
-   "type": "image-full",
+   "type": "image-portrait",
    "items": [
     {
-     "src": "caseirinhos-04-back-label.jpg",
+     "src": "caseirinhos-05.jpg",
      "alt": {
-      "en": "Back of two Caseirinhos bread packages, one orange and one blue, with nutrition table, ingredients and the bun mascot playing",
-      "pt": "Verso de duas embalagens de pão Caseirinhos, uma laranja e uma azul, com tabela nutricional, ingredientes e o mascote pãozinho brincando"
+      "en": "Caseirinhos, project image 4",
+      "pt": "Caseirinhos, imagem do projeto 4"
      },
      "caption": {
-      "en": "On the back, the nutrition table and ingredients stay clear without losing the look.",
-      "pt": "No verso, tabela nutricional e ingredientes ficam claros sem tirar o visual."
+      "en": "Image caption coming soon.",
+      "pt": "Legenda da imagem em breve."
      }
     }
    ]
