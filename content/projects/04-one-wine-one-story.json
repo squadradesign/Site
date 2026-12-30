@@ -49,146 +49,62 @@
  },
  "gallery": [
   {
-   "type": "image-full",
+   "type": "image-side",
    "items": [
     {
-     "src": "vinhos-02.jpg",
+     "src": "vinhos-01-corporate.jpg",
      "alt": {
       "en": "One wine, one story, project image 1",
       "pt": "Um vinho, uma história, imagem do projeto 1"
      },
+     "title": {
+      "en": "Corporate",
+      "pt": "Corporativo"
+     },
      "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
+      "en": "At corporate events, a custom wine surprises the guests. Each bottle carries the company's brand and a message for whoever receives it.",
+      "pt": "Em eventos corporativos, o vinho personalizado surpreende os convidados. Cada garrafa leva a marca da empresa e uma mensagem para quem recebe."
      }
     }
    ]
   },
   {
-   "type": "image-pair",
+   "type": "image-side",
    "items": [
     {
-     "src": "vinhos-03.jpg",
+     "src": "vinhos-02-wedding.jpg",
      "alt": {
       "en": "One wine, one story, project image 2",
       "pt": "Um vinho, uma história, imagem do projeto 2"
      },
+     "title": {
+      "en": "Wedding",
+      "pt": "Casamento"
+     },
      "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
+      "en": "From the groomsmen's invitation to the wine on the table, everything at the wedding can have your style. The label carries the couple's monogram, the date and the place.",
+      "pt": "Do convite aos padrinhos ao vinho da mesa, tudo no casamento pode ter o seu estilo. O rótulo leva o monograma do casal, a data e o local."
      }
-    },
+    }
+   ],
+   "layout": "reverse"
+  },
+  {
+   "type": "image-side",
+   "items": [
     {
-     "src": "vinhos-04.jpg",
+     "src": "vinhos-03-construction.jpg",
      "alt": {
       "en": "One wine, one story, project image 3",
       "pt": "Um vinho, uma história, imagem do projeto 3"
      },
-     "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
-     }
-    }
-   ]
-  },
-  {
-   "type": "image-portrait",
-   "items": [
-    {
-     "src": "vinhos-05.jpg",
-     "alt": {
-      "en": "One wine, one story, project image 4",
-      "pt": "Um vinho, uma história, imagem do projeto 4"
+     "title": {
+      "en": "Construction",
+      "pt": "Obra"
      },
      "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
-     }
-    }
-   ]
-  },
-  {
-   "type": "image-full",
-   "items": [
-    {
-     "src": "vinhos-06.jpg",
-     "alt": {
-      "en": "One wine, one story, project image 5",
-      "pt": "Um vinho, uma história, imagem do projeto 5"
-     },
-     "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
-     }
-    }
-   ]
-  },
-  {
-   "type": "image-pair",
-   "items": [
-    {
-     "src": "vinhos-07.jpg",
-     "alt": {
-      "en": "One wine, one story, project image 6",
-      "pt": "Um vinho, uma história, imagem do projeto 6"
-     },
-     "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
-     }
-    },
-    {
-     "src": "vinhos-08.jpg",
-     "alt": {
-      "en": "One wine, one story, project image 7",
-      "pt": "Um vinho, uma história, imagem do projeto 7"
-     },
-     "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
-     }
-    }
-   ]
-  },
-  {
-   "type": "image-full",
-   "items": [
-    {
-     "src": "vinhos-09.jpg",
-     "alt": {
-      "en": "One wine, one story, project image 8",
-      "pt": "Um vinho, uma história, imagem do projeto 8"
-     },
-     "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
-     }
-    }
-   ]
-  },
-  {
-   "type": "image-pair",
-   "items": [
-    {
-     "src": "vinhos-10.jpg",
-     "alt": {
-      "en": "One wine, one story, project image 9",
-      "pt": "Um vinho, uma história, imagem do projeto 9"
-     },
-     "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
-     }
-    },
-    {
-     "src": "vinhos-11.jpg",
-     "alt": {
-      "en": "One wine, one story, project image 10",
-      "pt": "Um vinho, uma história, imagem do projeto 10"
-     },
-     "caption": {
-      "en": "Image caption coming soon.",
-      "pt": "Legenda da imagem em breve."
+      "en": "At the handover of a project, the wine leaves a memory. The label carries the builder's brand and a message for the client receiving the keys.",
+      "pt": "Na entrega da obra, o vinho deixa uma memória. O rótulo leva a marca da construtora e uma mensagem para o cliente que recebe a chave."
      }
     }
    ]

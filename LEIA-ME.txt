@@ -39,6 +39,8 @@ PÁGINAS DOS PROJETOS (cases)
   "layout": "bento-r" faz o inverso: a 2ª imagem fica maior (use 4:5 na 1ª e 4:3 na 2ª).
   "layout": "fit" num image-pair usa a proporção original de cada foto (ex.: "ratio": "1710:2000"):
   as colunas ficam proporcionais e as duas fotos com a mesma altura. Prepare as fotos com "native".
+  Bloco "image-side": foto 5:4 ao lado de um título curto e legenda, sem número.
+  Cada item leva "title" e "caption" em en/pt; "layout": "reverse" põe o texto à esquerda.
   Use nomes de arquivo novos e descritivos (ex.: pinea-06-brand-line.jpg) ao trocar uma
   imagem, para o navegador não mostrar a versão antiga guardada em cache.
 - Depois de editar um JSON (ou uma página EN), rode:  python3 tools/build-pt.py

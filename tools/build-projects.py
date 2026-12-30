@@ -27,10 +27,10 @@ L = {
         'view': 'Ver projeto'},
 }
 DOTS = '<span class="d"><i></i><i></i><i></i></span>'
-RATIO = {'image-full': 'r169', 'image-portrait': 'r45', 'image-pair': 'r11'}
+RATIO = {'image-full': 'r169', 'image-portrait': 'r45', 'image-pair': 'r11', 'image-side': 'r54'}
 
 
-RATIOS = {'16:9': 'r169', '1:1': 'r11', '4:5': 'r45', '4:3': 'r43'}
+RATIOS = {'16:9': 'r169', '1:1': 'r11', '4:5': 'r45', '4:3': 'r43', '5:4': 'r54'}
 
 
 def ratio_of(block, item):
@@ -134,6 +134,14 @@ def page(p, allp, lang):
     # 6. gallery: every image gets an automatic number and its caption
     g, n = [], 0
     for b in p['gallery']:
+        if b['type'] == 'image-side':
+            # photo 5:4 beside a text column (short title + caption); "layout": "reverse" puts the text on the left
+            it = b['items'][0]
+            n += 1
+            g.append('<div class="g-side%s"><figure class="g-side-img">%s</figure><div class="g-side-txt"><h3>%s</h3><p>%s</p></div></div>'
+                     % (' reverse' if b.get('layout') == 'reverse' else '',
+                        picture(it['src'], it['alt'][lang], ratio_of(b, it), up), e(it['title'][lang]), e(it['caption'][lang])))
+            continue
         figs = []
         for it in b['items']:
             n += 1
